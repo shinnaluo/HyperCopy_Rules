@@ -1,0 +1,299 @@
+[
+  {
+    "id": "657a1553-b6df-4551-9ba9-5a756ee64bb5",
+    "name": "123网盘",
+    "category": "link",
+    "packageName": "com.mfcloudcalculate.networkdisk",
+    "actionMode": "parse_and_open",
+    "createdAt": null,
+    "file": "rules/link/123网盘_com.mfcloudcalculate.networkdisk.json"
+  },
+  {
+    "id": "bilibili_following_detail",
+    "name": "B站动态",
+    "category": "link",
+    "packageName": "tv.danmaku.bili",
+    "actionMode": "parse_and_open",
+    "createdAt": 1784890744587,
+    "file": "rules/link/B站动态_tv.danmaku.bili.json"
+  },
+  {
+    "id": "bilibili_video_in_b23_open",
+    "name": "B站国际版短链接",
+    "category": "link",
+    "packageName": "com.bilibili.app.in",
+    "actionMode": "webview_resolve_and_open",
+    "createdAt": 1782890650489,
+    "file": "rules/link/B站国际版短链接_com.bilibili.app.in.json"
+  },
+  {
+    "id": "bilibili_video_in_parse_open",
+    "name": "B站国际版视频",
+    "category": "link",
+    "packageName": "com.bilibili.app.in",
+    "actionMode": "parse_and_open",
+    "createdAt": 1782825612716,
+    "file": "rules/link/B站国际版视频_com.bilibili.app.in.json"
+  },
+  {
+    "id": "bilibili_live",
+    "name": "B站直播",
+    "category": "link",
+    "packageName": "tv.danmaku.bili",
+    "actionMode": "parse_and_open",
+    "createdAt": 1784889840496,
+    "file": "rules/link/B站直播_tv.danmaku.bili.json"
+  },
+  {
+    "id": "bilibili_video_b23_open",
+    "name": "B站短链接",
+    "category": "link",
+    "packageName": "tv.danmaku.bili",
+    "actionMode": "webview_resolve_and_open",
+    "createdAt": 1782890650489,
+    "file": "rules/link/B站短链接_tv.danmaku.bili.json"
+  },
+  {
+    "id": "bilibili_video_parse_open",
+    "name": "B站视频",
+    "category": "link",
+    "packageName": "tv.danmaku.bili",
+    "actionMode": "parse_and_open",
+    "createdAt": 1782825612716,
+    "file": "rules/link/B站视频_tv.danmaku.bili.json"
+  },
+  {
+    "id": "cloud_link_Chrome_com.android.chrome",
+    "name": "Chrome",
+    "category": "link",
+    "packageName": "com.android.chrome",
+    "actionMode": "direct_open",
+    "createdAt": 1752200000000,
+    "file": "rules/link/Chrome_com.android.chrome.json"
+  },
+  {
+    "id": "cloud_link_Telegram_org.telegram.messenger",
+    "name": "Telegram",
+    "category": "link",
+    "packageName": "org.telegram.messenger",
+    "actionMode": "direct_open",
+    "createdAt": 1782918046962,
+    "file": "rules/link/Telegram_org.telegram.messenger.json"
+  },
+  {
+    "id": "cloud_link_X_com.twitter.android",
+    "name": "X",
+    "category": "link",
+    "packageName": "com.twitter.android",
+    "actionMode": "direct_open",
+    "createdAt": 1782908164124,
+    "file": "rules/link/X_com.twitter.android.json"
+  },
+  {
+    "id": "cloud_link_139yun_com.chinamobile.mcloud",
+    "name": "中国移动云盘",
+    "category": "link",
+    "packageName": "com.chinamobile.mcloud",
+    "actionMode": "direct_open",
+    "createdAt": null,
+    "file": "rules/link/中国移动云盘_com.chinamobile.mcloud.json"
+  },
+  {
+    "id": "cloud_link_京东_com.jingdong.app.mall",
+    "name": "京东",
+    "category": "link",
+    "packageName": "com.jingdong.app.mall",
+    "actionMode": "direct_open",
+    "createdAt": null,
+    "file": "rules/link/京东_com.jingdong.app.mall.json"
+  },
+  {
+    "id": "95680846-07d2-48dc-905b-c5fe4fa89f41",
+    "name": "夸克",
+    "category": "link",
+    "packageName": "com.quark.browser",
+    "actionMode": "direct_open",
+    "createdAt": 1782893786186,
+    "file": "rules/link/夸克_com.quark.browser.json"
+  },
+  {
+    "id": "cloud_link_夸克网盘_com.quark.clouddrive",
+    "name": "夸克网盘",
+    "category": "link",
+    "packageName": "com.quark.clouddrive",
+    "actionMode": "direct_open",
+    "createdAt": 1782893786187,
+    "file": "rules/link/夸克网盘_com.quark.clouddrive.json"
+  },
+  {
+    "id": "xiaomi_community_post",
+    "name": "小米社区帖子",
+    "category": "link",
+    "packageName": "com.xiaomi.vipaccount",
+    "actionMode": "webview_resolve_and_open",
+    "createdAt": 1783818719763,
+    "file": "rules/link/小米社区帖子_com.xiaomi.vipaccount.json"
+  },
+  {
+    "id": "cloud_link_小红书_com.xingin.xhs",
+    "name": "小红书",
+    "category": "link",
+    "packageName": "com.xingin.xhs",
+    "actionMode": "webview_resolve_and_open",
+    "createdAt": 1785676288469,
+    "file": "rules/link/小红书_com.xingin.xhs.json"
+  },
+  {
+    "id": "cloud_link_微博_com.sina.weibo",
+    "name": "微博",
+    "category": "link",
+    "packageName": "com.sina.weibo",
+    "actionMode": "parse_and_open",
+    "createdAt": 1782905161821,
+    "file": "rules/link/微博_com.sina.weibo.json"
+  },
+  {
+    "id": "cloud_link_快手_com.smile.gifmaker",
+    "name": "快手",
+    "category": "link",
+    "packageName": "com.smile.gifmaker",
+    "actionMode": "webview_resolve_and_open",
+    "createdAt": 1782918046964,
+    "file": "rules/link/快手_com.smile.gifmaker.json"
+  },
+  {
+    "id": "douyin_short_webview_resolve",
+    "name": "抖音",
+    "category": "link",
+    "packageName": "com.ss.android.ugc.aweme",
+    "actionMode": "webview_resolve_and_open",
+    "createdAt": 1782840891151,
+    "file": "rules/link/抖音_com.ss.android.ugc.aweme.json"
+  },
+  {
+    "id": "douyin_lite_short_webview_resolve",
+    "name": "抖音极速版",
+    "category": "link",
+    "packageName": "com.ss.android.ugc.aweme.lite",
+    "actionMode": "webview_resolve_and_open",
+    "createdAt": 1782840891151,
+    "file": "rules/link/抖音极速版_com.ss.android.ugc.aweme.lite.json"
+  },
+  {
+    "id": "pinduoduo_goods_parse_open",
+    "name": "拼多多链接",
+    "category": "link",
+    "packageName": "com.xunmeng.pinduoduo",
+    "actionMode": "direct_open",
+    "createdAt": 1782844051565,
+    "file": "rules/link/拼多多链接_com.xunmeng.pinduoduo.json"
+  },
+  {
+    "id": "cloud_link_浏览器",
+    "name": "浏览器",
+    "category": "link",
+    "packageName": "",
+    "actionMode": "direct_open",
+    "createdAt": 1752200000000,
+    "file": "rules/link/浏览器.json"
+  },
+  {
+    "id": "cloud_link_淘口令_com.taobao.taobao",
+    "name": "淘口令",
+    "category": "link",
+    "packageName": "com.taobao.taobao",
+    "actionMode": "direct_open",
+    "createdAt": 1783668225675,
+    "file": "rules/link/淘口令_com.taobao.taobao.json"
+  },
+  {
+    "id": "taobao_short_direct_open",
+    "name": "淘宝",
+    "category": "link",
+    "packageName": "com.taobao.taobao",
+    "actionMode": "direct_open",
+    "createdAt": 1796523913678,
+    "file": "rules/link/淘宝_com.taobao.taobao.json"
+  },
+  {
+    "id": "cloud_link_百度网盘_com.baidu.netdisk",
+    "name": "百度网盘",
+    "category": "link",
+    "packageName": "com.baidu.netdisk",
+    "actionMode": "direct_open",
+    "createdAt": 1785929387000,
+    "file": "rules/link/百度网盘_com.baidu.netdisk.json"
+  },
+  {
+    "id": "cloud_link_美团_com.sankuai.meituan",
+    "name": "美团",
+    "category": "link",
+    "packageName": "com.sankuai.meituan",
+    "actionMode": "direct_open",
+    "createdAt": 1782918046963,
+    "file": "rules/link/美团_com.sankuai.meituan.json"
+  },
+  {
+    "id": "cloud_link_xunlei_com.xunlei.downloadprovider",
+    "name": "迅雷云盘",
+    "category": "link",
+    "packageName": "com.xunlei.downloadprovider",
+    "actionMode": "direct_open",
+    "createdAt": null,
+    "file": "rules/link/迅雷云盘_com.xunlei.downloadprovider.json"
+  },
+  {
+    "id": "cloud_link_com.coolapk.market",
+    "name": "酷安",
+    "category": "link",
+    "packageName": "com.coolapk.market",
+    "actionMode": "direct_open",
+    "createdAt": null,
+    "file": "rules/link/酷安_com.coolapk.market.json"
+  },
+  {
+    "id": "cloud_link_闲鱼_com.taobao.idlefish",
+    "name": "闲鱼",
+    "category": "link",
+    "packageName": "com.taobao.idlefish",
+    "actionMode": "parse_and_open",
+    "createdAt": 1783616641063,
+    "file": "rules/link/闲鱼_com.taobao.idlefish.json"
+  },
+  {
+    "id": "cloud_link_aliyundrive_com.alicloud.databox",
+    "name": "阿里云盘",
+    "category": "link",
+    "packageName": "com.alicloud.databox",
+    "actionMode": "direct_open",
+    "createdAt": null,
+    "file": "rules/link/阿里云盘_com.alicloud.databox.json"
+  },
+  {
+    "id": "cloud_text_快递100_com.Kingdee.Express",
+    "name": "快递100",
+    "category": "express",
+    "packageName": "com.Kingdee.Express",
+    "actionMode": "direct_open",
+    "createdAt": 1785677553522,
+    "file": "rules/text/快递100_com.Kingdee.Express.json"
+  },
+  {
+    "id": "cloud_text_迅雷磁力链接_com.xunlei.downloadprovider",
+    "name": "迅雷磁力链接",
+    "category": "text",
+    "packageName": "com.xunlei.downloadprovider",
+    "actionMode": "direct_open",
+    "createdAt": 1782989804350,
+    "file": "rules/text/迅雷磁力链接_com.xunlei.downloadprovider.json"
+  },
+  {
+    "id": "androidamap_adress",
+    "name": "高德地址跳转",
+    "category": "address",
+    "packageName": "com.autonavi.minimap",
+    "actionMode": "direct_open",
+    "createdAt": 1782825816808,
+    "file": "rules/text/高德地址跳转_com.autonavi.minimap.json"
+  }
+]

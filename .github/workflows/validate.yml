@@ -32,8 +32,8 @@ jobs:
         run: node scripts/validate-rules.mjs
       - name: 回归测试
         run: node scripts/test-rules.mjs
-      - name: 生成 index.json
-        run: node scripts/build-index.mjs
+      - name: 检查 index.json 是否最新
+        run: node scripts/build-index.mjs --check
 
   docs:
     runs-on: ubuntu-latest

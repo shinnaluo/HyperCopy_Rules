@@ -5,3 +5,6 @@
 /node_modules
 /docs/.vitepress/public
 /docs/public/rules
+
+# App 导出的规则包，不进仓库
+hypercopy-rules-*.json
