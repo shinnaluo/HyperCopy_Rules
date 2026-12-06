@@ -1,0 +1,94 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://hypercopy.dev/schema/rule.schema.json",
+  "title": "HyperCopy 规则",
+  "description": "HyperCopy 单条规则的结构定义。字段来源：app/src/main/java/io/github/hypercopy/data/rules/RuleConfig.kt",
+  "type": "object",
+  "required": ["name", "target"],
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1,
+      "description": "规则唯一标识。云端下载时 App 会用 cloud_<目录>_<文件名> 覆盖，但仍建议保持稳定，便于本地比对与去重。"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 40,
+      "description": "规则显示名称，出现在 App 规则列表里。"
+    },
+    "category": {
+      "enum": ["link", "text", "address", "express"],
+      "description": "规则分类。link 放 link/ 目录，其余三种放 text/ 目录。"
+    },
+    "enabled": {
+      "type": "boolean",
+      "description": "是否默认启用。"
+    },
+    "actionMode": {
+      "enum": ["parse_and_open", "direct_open", "webview_resolve_and_open"],
+      "description": "执行模式：提取参数后打开 / 直接传给目标 App / 隐藏 WebView 解析短链后打开。"
+    },
+    "matchRegex": {
+      "type": "string",
+      "description": "兼容字段：未配置 triggerRegexes 时作为触发条件，任一匹配即命中。"
+    },
+    "parameterRegex": {
+      "type": "string",
+      "description": "兼容字段：未配置 extractionRegexes 时作为参数提取规则，捕获组按顺序映射到 ${p1}、${p2}。"
+    },
+    "triggerRegexes": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 },
+      "description": "触发条件数组，任一命中即触发。配置后会完全取代 matchRegex。"
+    },
+    "extractionRegexes": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 },
+      "description": "提取规则数组，配置后会完全取代 parameterRegex。第 N 条的捕获组对应 ${rN}、${rN_M}。"
+    },
+    "parseAfterRedirect": {
+      "type": "boolean",
+      "description": "webview_resolve_and_open 模式下，是否对解析出的重定向地址再做一次参数提取。"
+    },
+    "target": {
+      "type": "object",
+      "required": ["type"],
+      "additionalProperties": false,
+      "properties": {
+        "type": {
+          "enum": ["url", "intent"],
+          "description": "url 直接作为 URI 打开；intent 按 intent:// 语法解析。"
+        },
+        "template": {
+          "type": "string",
+          "description": "目标模板，支持 ${p1} ${r1} ${r1_1} ${input} ${url:input} ${redirectUrl} ${raw:xxx}。"
+        },
+        "packageName": {
+          "type": "string",
+          "pattern": "^$|^[A-Za-z][A-Za-z0-9_]*(\\.[A-Za-z][A-Za-z0-9_]*)+$",
+          "description": "目标包名，留空表示不限定接收方。"
+        },
+        "action": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Intent action，默认 android.intent.action.VIEW。"
+        }
+      }
+    },
+    "clearClipboardAfterJump": {
+      "type": "boolean",
+      "description": "跳转成功后是否清空剪贴板。"
+    },
+    "sourceUrl": {
+      "type": "string",
+      "description": "来源网页地址，仅作溯源记录，不参与匹配。"
+    },
+    "createdAt": {
+      "type": "integer",
+      "minimum": 946684800000,
+      "description": "创建时间（毫秒时间戳）。"
+    }
+  }
+}

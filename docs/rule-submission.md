@@ -23,6 +23,19 @@
 - 链接跳转规则（`category: "link"`）→ 放到 `link` 文件夹
 - 口令/文本识别规则（`category: "text"` 或 `address`）→ 放到 `text` 文件夹
 
+字段含义见[字段说明](./rule-json)，`text` 目录还支持 `express`（快递单号）分类。
+
+## 提交前自检
+
+仓库内置了校验脚本，把仓库克隆到本地后跑一遍，能提前发现大部分会被打回的问题：
+
+```bash
+node scripts/validate-rules.mjs   # 字段拼写、命名与包名一致、目录与分类匹配、正则可编译、模板变量越界
+node scripts/test-rules.mjs       # 用 tests/cases.json 里的样例跑回归
+```
+
+每条规则建议在 `tests/cases.json` 里补一条用例，写明复制内容、可选的 `redirectUrl`、以及期望拼出的目标地址。PR 提交后 GitHub Actions 会自动跑这两个脚本，红色的检查项点开就能看到具体文件和字段。
+
 ## 提交步骤
 
 ### 第一步：Fork 仓库

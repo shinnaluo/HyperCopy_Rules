@@ -1,30 +1,7 @@
 import { defineConfig } from 'vitepress'
-import fs from 'fs'
-import path from 'path'
 
-const root = path.resolve(__dirname, '../..')
-const publicDir = path.join(root, 'docs', 'public', 'rules')
-const srcDirs = ['link', 'text']
-const index: { id?: string; name: string; category: string; file: string }[] = []
-
-for (const dir of srcDirs) {
-  const src = path.join(root, dir)
-  const dest = path.join(publicDir, dir)
-  if (!fs.existsSync(src)) continue
-  fs.cpSync(src, dest, { recursive: true })
-  const files = fs.readdirSync(src).filter(f => f.endsWith('.json'))
-  for (const file of files) {
-    const content = JSON.parse(fs.readFileSync(path.join(src, file), 'utf-8'))
-    index.push({
-      id: content.id,
-      name: content.name,
-      category: content.category,
-      file: `rules/${dir}/${file}`
-    })
-  }
-}
-fs.mkdirSync(publicDir, { recursive: true })
-fs.writeFileSync(path.join(publicDir, 'index.json'), JSON.stringify(index, null, 2))
+// 规则复制与 index.json 生成统一由 scripts/build-index.mjs 负责（docs:dev / docs:build 前置执行），
+// 这里不再重复实现一份，避免两处逻辑不一致。
 
 export default defineConfig({
   title: 'HyperCopy',
@@ -92,6 +69,7 @@ function nav(lang: string) {
     return [
       { text: '快速上手', link: '/getting-started', activeMatch: '/getting-started' },
       { text: '制作规则', link: '/rule-creation', activeMatch: '/rule-creation' },
+      { text: '字段说明', link: '/rule-json', activeMatch: '/rule-json' },
       { text: '上传规则', link: '/rule-submission', activeMatch: '/rule-submission' },
       { text: '赞助者', link: '/donors', activeMatch: '/donors' }
     ]
@@ -117,6 +95,7 @@ function sidebar(lang: string) {
         text: '规则',
         items: [
           { text: '制作规则', link: '/rule-creation' },
+          { text: '字段说明', link: '/rule-json' },
           { text: '上传规则', link: '/rule-submission' }
         ]
       },
