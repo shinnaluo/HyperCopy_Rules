@@ -4,7 +4,7 @@
   "category": "link",
   "enabled": true,
   "actionMode": "direct_open",
-  "matchRegex": ".tb\\.cn.*",
+  "matchRegex": ".*\\.tb\\.cn.*",
   "parameterRegex": ".*(.+).*",
   "target": {
     "type": "url",
@@ -13,5 +13,5 @@
     "action": "android.intent.action.VIEW"
   },
   "sourceUrl": "https:\/\/e.tb.cn\/",
-  "createdAt": 0
+  "createdAt": 1796523913678
 }

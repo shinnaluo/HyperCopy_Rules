@@ -1,0 +1,89 @@
+[
+  {
+    "file": "link/B站视频_tv.danmaku.bili.json",
+    "input": "https://www.bilibili.com/video/BV1xx411c7mD?share_source=copy_web",
+    "expect": {
+      "matched": true,
+      "template": "bilibili://video/BV1xx411c7mD",
+      "packageName": "tv.danmaku.bili"
+    }
+  },
+  {
+    "file": "link/B站视频_tv.danmaku.bili.json",
+    "input": "https://example.com/article/123",
+    "expect": {
+      "matched": false
+    }
+  },
+  {
+    "file": "link/B站短链接_tv.danmaku.bili.json",
+    "input": "https://www.bilibili.com/video/BV1xx411c7mD",
+    "expect": {
+      "matched": true,
+      "template": "bilibili://video/BV1xx411c7mD"
+    }
+  },
+  {
+    "file": "link/抖音_com.ss.android.ugc.aweme.json",
+    "input": "3.14 复制打开抖音，看看【某某的作品】 https://v.douyin.com/iRNBho6u/",
+    "expect": {
+      "matched": true
+    }
+  },
+  {
+    "file": "link/抖音_com.ss.android.ugc.aweme.json",
+    "input": "https://v.douyin.com/iRNBho6u/",
+    "redirectUrl": "https://www.douyin.com/video/7300000000000000000",
+    "expect": {
+      "matched": true,
+      "template": "snssdk1128://aweme/detail/7300000000000000000"
+    }
+  },
+  {
+    "file": "text/高德地址跳转_com.autonavi.minimap.json",
+    "input": "浙江省台州市玉环市芦浦镇医药包装工业园区",
+    "expect": {
+      "matched": true,
+      "template": "androidamap://poi?keywords=浙江省台州市玉环市芦浦镇医药包装工业园区",
+      "packageName": "com.autonavi.minimap"
+    }
+  },
+  {
+    "file": "text/快递100_com.Kingdee.Express.json",
+    "input": "SF1234567890123",
+    "expect": {
+      "matched": true,
+      "packageName": "com.Kingdee.Express"
+    }
+  },
+  {
+    "file": "text/快递100_com.Kingdee.Express.json",
+    "input": "今天下午开会，记得带资料",
+    "expect": {
+      "matched": false
+    }
+  },
+  {
+    "file": "link/京东_com.jingdong.app.mall.json",
+    "input": "https://u.jd.com/abcdefg",
+    "expect": {
+      "matched": true,
+      "template": "openapp.jdmobile://virtual?params={'category':'jump','des':'m','url':'https://u.jd.com/abcdefg'}"
+    }
+  },
+  {
+    "file": "link/淘宝_com.taobao.taobao.json",
+    "input": "https://e.tb.cn/h.abcdefg",
+    "expect": {
+      "matched": true,
+      "template": "https://e.tb.cn/h.abcdefg"
+    }
+  },
+  {
+    "file": "link/淘宝_com.taobao.taobao.json",
+    "input": "https://example.com/atb.cn",
+    "expect": {
+      "matched": false
+    }
+  }
+]

@@ -4,9 +4,14 @@
     "vue": "^3.5.32"
   },
   "scripts": {
-    "docs:dev": "vitepress dev docs",
-    "docs:build": "node scripts/copy-rules.js && vitepress build docs",
-    "docs:preview": "vitepress preview docs"
+    "docs:dev": "node scripts/build-index.mjs && vitepress dev docs",
+    "docs:build": "node scripts/build-index.mjs && vitepress build docs",
+    "docs:preview": "vitepress preview docs",
+    "validate": "node scripts/validate-rules.mjs",
+    "test": "node scripts/test-rules.mjs",
+    "check": "node scripts/validate-rules.mjs && node scripts/test-rules.mjs",
+    "rules:build": "node scripts/build-index.mjs",
+    "rule:new": "node scripts/new-rule.mjs"
   },
   "packageManager": "yarn@1.22.22+sha512.a6b2f7906b721bba3d67d4aff083df04dad64c399707841b7acf00f6b133b7ac24255f2652fa22ae3534329dc6180534e98d17432037ff6fd140556e2bb3137e"
 }

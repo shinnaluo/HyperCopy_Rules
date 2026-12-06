@@ -1,0 +1,49 @@
+name: validate-rules
+
+on:
+  pull_request:
+    paths:
+      - 'link/**'
+      - 'text/**'
+      - 'schema/**'
+      - 'scripts/**'
+      - 'tests/**'
+      - 'package.json'
+      - '.github/workflows/**'
+  push:
+    branches: [main]
+    paths:
+      - 'link/**'
+      - 'text/**'
+      - 'schema/**'
+      - 'scripts/**'
+      - 'tests/**'
+  workflow_dispatch:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: 校验规则
+        run: node scripts/validate-rules.mjs
+      - name: 回归测试
+        run: node scripts/test-rules.mjs
+      - name: 生成 index.json
+        run: node scripts/build-index.mjs
+
+  docs:
+    runs-on: ubuntu-latest
+    needs: check
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: 安装依赖
+        run: corepack enable && yarn install --frozen-lockfile
+      - name: 构建文档站
+        run: yarn docs:build

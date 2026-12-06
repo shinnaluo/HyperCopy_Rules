@@ -1,0 +1,10 @@
+{
+  "json.schemas": [
+    {
+      "fileMatch": ["/link/*.json", "/text/*.json"],
+      "url": "./schema/rule.schema.json"
+    }
+  ],
+  "files.eol": "\n",
+  "files.insertFinalNewline": true
+}
