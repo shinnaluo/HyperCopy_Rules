@@ -1,0 +1,18 @@
+{
+  "id": "meituan_waimai",
+  "name": "美团外卖",
+  "category": "link",
+  "actionMode": "direct_open",
+  "matchRegex": "^(?=[\\s\\S]*外卖)[\\s\\S]*dpurl\\.cn/",
+  "parameterRegex": "",
+  "triggerRegexes": [
+    "^(?=[\\s\\S]*外卖)[\\s\\S]*dpurl\\.cn/"
+  ],
+  "target": {
+    "type": "url",
+    "template": "meituanwaimai://waimai.meituan.com/browser?inner_url=${url:input}",
+    "packageName": "com.sankuai.meituan.takeoutnew",
+    "action": "android.intent.action.VIEW"
+  },
+  "createdAt": 1796742198763
+}

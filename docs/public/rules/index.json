@@ -54,6 +54,15 @@
     "file": "rules/link/115分享链接_com.ylmf.androidclient.json"
   },
   {
+    "id": "115_hash_code",
+    "name": "115井号链接",
+    "category": "link",
+    "packageName": "com.ylmf.androidclient",
+    "actionMode": "parse_and_open",
+    "createdAt": 1796742198763,
+    "file": "rules/link/115井号链接_com.ylmf.androidclient.json"
+  },
+  {
     "id": "115_2",
     "name": "115分享链接（无访问码）",
     "category": "link",
@@ -106,6 +115,15 @@
     "actionMode": "direct_open",
     "createdAt": 1796724126457,
     "file": "rules/link/百度网盘（云取）_com.yunget.app.json"
+  },
+  {
+    "id": "baidu_pwd",
+    "name": "百度网盘带码链接",
+    "category": "link",
+    "packageName": "com.baidu.netdisk",
+    "actionMode": "parse_and_open",
+    "createdAt": 1796742198763,
+    "file": "rules/link/百度网盘带码链接_com.baidu.netdisk.json"
   },
   {
     "id": "cloud_link_百度网盘_com.baidu.netdisk",
@@ -162,13 +180,31 @@
     "file": "rules/link/阿里云盘（云取）_com.yunget.app.json"
   },
   {
-    "id": "databox_15",
-    "name": "阿里云盘",
+    "id": "aliyun_share_pwd",
+    "name": "阿里云盘分享（带提取码）",
     "category": "link",
     "packageName": "com.alicloud.databox",
-    "actionMode": "direct_open",
-    "createdAt": 1796487049016,
-    "file": "rules/link/阿里云盘_com.alicloud.databox.json"
+    "actionMode": "parse_and_open",
+    "createdAt": 1796742198763,
+    "file": "rules/link/阿里云盘分享（带提取码）_com.alicloud.databox.json"
+  },
+  {
+    "id": "aliyun_share",
+    "name": "阿里云盘分享",
+    "category": "link",
+    "packageName": "com.alicloud.databox",
+    "actionMode": "parse_and_open",
+    "createdAt": 1796742198763,
+    "file": "rules/link/阿里云盘分享_com.alicloud.databox.json"
+  },
+  {
+    "id": "aliyun_friend",
+    "name": "阿里云盘好友分享",
+    "category": "link",
+    "packageName": "com.alicloud.databox",
+    "actionMode": "parse_and_open",
+    "createdAt": 1796742198763,
+    "file": "rules/link/阿里云盘好友分享_com.alicloud.databox.json"
   },
   {
     "id": "app_16",
@@ -270,6 +306,15 @@
     "file": "rules/link/京东_com.jingdong.app.mall.json"
   },
   {
+    "id": "alibaba_1688",
+    "name": "1688",
+    "category": "link",
+    "packageName": "com.alibaba.wireless",
+    "actionMode": "direct_open",
+    "createdAt": 1796742198763,
+    "file": "rules/link/1688_com.alibaba.wireless.json"
+  },
+  {
     "id": "cloud_link_小红书_com.xingin.xhs",
     "name": "小红书",
     "category": "link",
@@ -360,6 +405,15 @@
     "file": "rules/link/知乎_com.zhihu.android.json"
   },
   {
+    "id": "tieba",
+    "name": "百度贴吧",
+    "category": "link",
+    "packageName": "com.baidu.tieba",
+    "actionMode": "parse_and_open",
+    "createdAt": 1796742198763,
+    "file": "rules/link/百度贴吧_com.baidu.tieba.json"
+  },
+  {
     "id": "netease_music_short",
     "name": "网易云音乐短链",
     "category": "link",
@@ -405,6 +459,24 @@
     "file": "rules/link/小米社区_com.xiaomi.vipaccount.json"
   },
   {
+    "id": "kurobbs",
+    "name": "库街区",
+    "category": "link",
+    "packageName": "com.kurogame.kjq",
+    "actionMode": "parse_and_open",
+    "createdAt": 1796742198763,
+    "file": "rules/link/库街区_com.kurogame.kjq.json"
+  },
+  {
+    "id": "miyoushe",
+    "name": "米游社",
+    "category": "link",
+    "packageName": "com.mihoyo.hyperion",
+    "actionMode": "direct_open",
+    "createdAt": 1796742198763,
+    "file": "rules/link/米游社_com.mihoyo.hyperion.json"
+  },
+  {
     "id": "tencent_video",
     "name": "腾讯视频",
     "category": "link",
@@ -439,6 +511,24 @@
     "actionMode": "direct_open",
     "createdAt": 1796728273444,
     "file": "rules/link/芒果TV_com.hunantv.imgo.activity.json"
+  },
+  {
+    "id": "youtube",
+    "name": "YouTube",
+    "category": "link",
+    "packageName": "com.google.android.youtube",
+    "actionMode": "direct_open",
+    "createdAt": 1796742198763,
+    "file": "rules/link/YouTube_com.google.android.youtube.json"
+  },
+  {
+    "id": "meituan_waimai",
+    "name": "美团外卖",
+    "category": "link",
+    "packageName": "com.sankuai.meituan.takeoutnew",
+    "actionMode": "direct_open",
+    "createdAt": 1796742198763,
+    "file": "rules/link/美团外卖_com.sankuai.meituan.takeoutnew.json"
   },
   {
     "id": "meituan",

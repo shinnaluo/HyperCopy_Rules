@@ -402,5 +402,144 @@
       "template": "snssdk2329://aweme/detail/7301234567890123456",
       "packageName": "com.ss.android.ugc.aweme.lite"
     }
+  },
+  {
+    "file": "link/淘宝短链_com.taobao.taobao.json",
+    "input": "7👈 复制打开淘宝，看看【某某的宝贝】 https://m.tb.cn/h.5AbCdEf",
+    "expect": {
+      "matched": true,
+      "template": "https://m.tb.cn/h.5AbCdEf",
+      "packageName": "com.taobao.taobao"
+    }
+  },
+  {
+    "file": "link/淘宝短链_com.taobao.taobao.json",
+    "input": "【闲鱼】我在闲鱼发布了宝贝 https://m.tb.cn/h.5AbCdEf 快来捡漏",
+    "expect": {
+      "matched": false
+    }
+  },
+  {
+    "file": "link/闲鱼_com.taobao.idlefish.json",
+    "input": "【闲鱼】我在闲鱼发布了宝贝 https://m.tb.cn/h.5AbCdEf 快来捡漏",
+    "expect": {
+      "matched": true,
+      "template": "fleamarket://2.taobao.com/onepiece?h5Url=https://m.tb.cn/h.5AbCdEf",
+      "packageName": "com.taobao.idlefish"
+    }
+  },
+  {
+    "file": "link/美团_com.sankuai.meituan.json",
+    "input": "https://dpurl.cn/AbCdEfGh",
+    "expect": {
+      "matched": true,
+      "template": "imeituan://www.meituan.com/web?notitlebar=1&url=https://dpurl.cn/AbCdEfGh",
+      "packageName": "com.sankuai.meituan"
+    }
+  },
+  {
+    "file": "link/美团外卖_com.sankuai.meituan.takeoutnew.json",
+    "input": "美团外卖红包 满30减15 https://dpurl.cn/AbCdEfGh",
+    "expect": {
+      "matched": true,
+      "template": "meituanwaimai://waimai.meituan.com/browser?inner_url=https://dpurl.cn/AbCdEfGh",
+      "packageName": "com.sankuai.meituan.takeoutnew"
+    }
+  },
+  {
+    "file": "link/百度网盘带码链接_com.baidu.netdisk.json",
+    "input": "链接: https://pan.baidu.com/s/1AbCdEfGh 提取码：ab12",
+    "expect": {
+      "matched": true,
+      "template": "bdnetdisk://n/action.SHARE_LINK?m_n_v=8.3.0&surl=1AbCdEfGh&pwd=ab12",
+      "packageName": "com.baidu.netdisk"
+    }
+  },
+  {
+    "file": "link/115井号链接_com.ylmf.androidclient.json",
+    "input": "https://115.com/s/sw1234#abcd",
+    "expect": {
+      "matched": true,
+      "template": "oof.disk://openurl/https://115.com/s/sw1234?password=abcd",
+      "packageName": "com.ylmf.androidclient"
+    }
+  },
+  {
+    "file": "link/阿里云盘分享（带提取码）_com.alicloud.databox.json",
+    "input": "https://www.alipan.com/s/AbCd1234 提取码: xy99",
+    "expect": {
+      "matched": true,
+      "template": "smartdrive://share/browse?shareId=AbCd1234&sharePwd=xy99",
+      "packageName": "com.alicloud.databox"
+    }
+  },
+  {
+    "file": "link/阿里云盘好友分享_com.alicloud.databox.json",
+    "input": "https://www.alipan.com/t/AbCd1234",
+    "expect": {
+      "matched": true,
+      "template": "smartdrive://friendshare/browse?shareId=AbCd1234",
+      "packageName": "com.alicloud.databox"
+    }
+  },
+  {
+    "file": "link/1688_com.alibaba.wireless.json",
+    "input": "https://detail.1688.com/offer/123456789.html",
+    "expect": {
+      "matched": true,
+      "template": "wireless1688://ma.m.1688.com/plugin?url=https://detail.1688.com/offer/123456789.html",
+      "packageName": "com.alibaba.wireless"
+    }
+  },
+  {
+    "file": "link/百度贴吧_com.baidu.tieba.json",
+    "input": "https://tieba.baidu.com/p/8765432100?share=9105",
+    "expect": {
+      "matched": true,
+      "template": "com.baidu.tieba://unidispatch/pb?tid=8765432100",
+      "packageName": "com.baidu.tieba"
+    }
+  },
+  {
+    "file": "link/库街区_com.kurogame.kjq.json",
+    "input": "https://www.kurobbs.com/postDetail.html?postId=123456789",
+    "expect": {
+      "matched": true,
+      "template": "kjq://home/post/postDetail?postId=123456789",
+      "packageName": "com.kurogame.kjq"
+    }
+  },
+  {
+    "file": "link/米游社_com.mihoyo.hyperion.json",
+    "input": "https://www.miyoushe.com/ys/article/123456",
+    "expect": {
+      "matched": true,
+      "packageName": "com.mihoyo.hyperion"
+    }
+  },
+  {
+    "file": "link/YouTube_com.google.android.youtube.json",
+    "input": "https://youtu.be/dQw4w9WgXcQ",
+    "expect": {
+      "matched": true,
+      "template": "https://youtu.be/dQw4w9WgXcQ",
+      "packageName": "com.google.android.youtube"
+    }
+  },
+  {
+    "file": "link/B站官方短链（哔哩哔哩）_tv.danmaku.bili.json",
+    "input": "https://bili2233.cn/AbCdEf",
+    "expect": {
+      "matched": true
+    }
+  },
+  {
+    "file": "link/B站_com.example.piliplus.json",
+    "input": "https://bili2233.cn/AbCdEf",
+    "expect": {
+      "matched": true,
+      "template": "https://bili2233.cn/AbCdEf",
+      "packageName": "com.example.piliplus"
+    }
   }
 ]

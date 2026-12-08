@@ -1,0 +1,22 @@
+{
+  "id": "115_hash_code",
+  "name": "115井号链接",
+  "category": "link",
+  "actionMode": "parse_and_open",
+  "matchRegex": ".*115(?:cdn)?\\.com/s/[A-Za-z0-9]+#[A-Za-z0-9]{4}.*",
+  "parameterRegex": "(https?://[^\\s#]*?115(?:cdn)?\\.com/s/[A-Za-z0-9]+)",
+  "triggerRegexes": [
+    ".*115(?:cdn)?\\.com/s/[A-Za-z0-9]+#[A-Za-z0-9]{4}.*"
+  ],
+  "extractionRegexes": [
+    "(https?://[^\\s#]*?115(?:cdn)?\\.com/s/[A-Za-z0-9]+)",
+    "#([A-Za-z0-9]{4})"
+  ],
+  "target": {
+    "type": "url",
+    "template": "oof.disk://openurl/${raw:r1}?password=${r2}",
+    "packageName": "com.ylmf.androidclient",
+    "action": "android.intent.action.VIEW"
+  },
+  "createdAt": 1796742198763
+}

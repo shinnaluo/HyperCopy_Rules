@@ -1,0 +1,21 @@
+{
+  "id": "kurobbs",
+  "name": "库街区",
+  "category": "link",
+  "actionMode": "parse_and_open",
+  "matchRegex": ".*kurobbs\\.com.*",
+  "parameterRegex": "[?&]postId=(\\d+)",
+  "triggerRegexes": [
+    ".*kurobbs\\.com.*"
+  ],
+  "extractionRegexes": [
+    "[?&]postId=(\\d+)"
+  ],
+  "target": {
+    "type": "url",
+    "template": "kjq://home/post/postDetail?postId=${r1}",
+    "packageName": "com.kurogame.kjq",
+    "action": "android.intent.action.VIEW"
+  },
+  "createdAt": 1796742198763
+}

@@ -3,10 +3,10 @@
   "name": "B站",
   "category": "link",
   "actionMode": "direct_open",
-  "matchRegex": ".*(?:bilibili\\.com|bilibili\\.tv|bilibili\\.cn|b23\\.tv).*",
+  "matchRegex": ".*(?:bilibili\\.com|bilibili\\.cn|bilibili\\.tv|m\\.acg\\.tv|bilibili\\.smgbb\\.cn|b23\\.tv|bili22\\.cn|bili23\\.cn|bili33\\.cn|bili2233\\.cn).*",
   "parameterRegex": "",
   "triggerRegexes": [
-    ".*(?:bilibili\\.com|bilibili\\.tv|bilibili\\.cn|b23\\.tv).*"
+    ".*(?:bilibili\\.com|bilibili\\.cn|bilibili\\.tv|m\\.acg\\.tv|bilibili\\.smgbb\\.cn|b23\\.tv|bili22\\.cn|bili23\\.cn|bili33\\.cn|bili2233\\.cn).*"
   ],
   "target": {
     "type": "url",

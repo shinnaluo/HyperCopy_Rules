@@ -1,0 +1,22 @@
+{
+  "id": "aliyun_share_pwd",
+  "name": "阿里云盘分享（带提取码）",
+  "category": "link",
+  "actionMode": "parse_and_open",
+  "matchRegex": ".*(?:aliyundrive|alipan)\\.com/s/[A-Za-z0-9]+.*(?:[?&]pwd=|提取码|密码).*",
+  "parameterRegex": "/s/([A-Za-z0-9]+)",
+  "triggerRegexes": [
+    ".*(?:aliyundrive|alipan)\\.com/s/[A-Za-z0-9]+.*(?:[?&]pwd=|提取码|密码).*"
+  ],
+  "extractionRegexes": [
+    "/s/([A-Za-z0-9]+)",
+    "(?:[?&]pwd=|(?:提取码|密码|访问码)\\s*[:：]?\\s*)([A-Za-z0-9]{4})"
+  ],
+  "target": {
+    "type": "url",
+    "template": "smartdrive://share/browse?shareId=${r1}&sharePwd=${r2}",
+    "packageName": "com.alicloud.databox",
+    "action": "android.intent.action.VIEW"
+  },
+  "createdAt": 1796742198763
+}

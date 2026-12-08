@@ -3,10 +3,10 @@
   "name": "美团",
   "category": "link",
   "actionMode": "direct_open",
-  "matchRegex": ".*dpurl\\.cn.*",
+  "matchRegex": "^(?![\\s\\S]*外卖)[\\s\\S]*dpurl\\.cn/",
   "parameterRegex": "",
   "triggerRegexes": [
-    ".*dpurl\\.cn.*"
+    "^(?![\\s\\S]*外卖)[\\s\\S]*dpurl\\.cn/"
   ],
   "target": {
     "type": "url",

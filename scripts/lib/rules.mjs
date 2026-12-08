@@ -120,19 +120,23 @@ export const RULE_ORDER = [
   // 网盘：云取 → 对应网盘 → 浏览器（最后），靠 App 的「目标包没装就跳过」逐级退让
   '115分享链接（云取）',
   '115分享链接',
+  '115井号链接',
   '115分享链接（无访问码）',
   '115磁力链接',
   '115电驴链接',
   '123网盘（云取）',
   '123网盘',
   '百度网盘（云取）',
+  '百度网盘带码链接',
   '百度网盘',
   '夸克网盘（云取）',
   '夸克网盘',
   '迅雷云盘（云取）',
   '迅雷云盘',
   '阿里云盘（云取）',
-  '阿里云盘',
+  '阿里云盘分享（带提取码）',
+  '阿里云盘分享',
+  '阿里云盘好友分享',
   '中国移动云盘（云取）',
   '中国移动云盘',
   '天翼云盘（云取）',
@@ -144,6 +148,7 @@ export const RULE_ORDER = [
   '闲鱼',
   '拼多多链接',
   '京东',
+  '1688',
   '小红书',
   '抖音长链',
   '抖音',
@@ -154,15 +159,20 @@ export const RULE_ORDER = [
   '微博短链',
   '微博移动版',
   '知乎',
+  '百度贴吧',
   '网易云音乐短链',
   '网易云音乐',
   'X',
   'Telegram',
   '小米社区',
+  '库街区',
+  '米游社',
   '腾讯视频',
   '爱奇艺',
   '优酷',
   '芒果TV',
+  'YouTube',
+  '美团外卖',
   '美团',
   '美团长链',
   '大众点评',
@@ -227,7 +237,18 @@ export function extractParameters(rule, text) {
       legacyIndex += 1
     })
   })
+  const code = extractAccessCode(text)
+  if (code) values.set('code', code)
   return values
+}
+
+/** 与 App 端 extractAccessCode 一致：提取码关键词、?pwd=、115 井号后缀。 */
+export function extractAccessCode(text) {
+  const keyword = text.match(/(?:提取码|提取密码|访问码|访问密码|密码|pwd|password)\s*[:：=]\s*([A-Za-z0-9]{4,8})/i)
+  if (keyword) return keyword[1]
+  const fragment = text.match(/115(?:cdn)?\.com\/s\/[A-Za-z0-9]+#([A-Za-z0-9]{4})/i)
+  if (fragment) return fragment[1]
+  return null
 }
 
 export function matchesInput(rule, text) {

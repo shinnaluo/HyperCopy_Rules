@@ -1,0 +1,21 @@
+{
+  "id": "aliyun_friend",
+  "name": "阿里云盘好友分享",
+  "category": "link",
+  "actionMode": "parse_and_open",
+  "matchRegex": ".*(?:aliyundrive|alipan)\\.com/t/[A-Za-z0-9]+.*",
+  "parameterRegex": "/t/([A-Za-z0-9]+)",
+  "triggerRegexes": [
+    ".*(?:aliyundrive|alipan)\\.com/t/[A-Za-z0-9]+.*"
+  ],
+  "extractionRegexes": [
+    "/t/([A-Za-z0-9]+)"
+  ],
+  "target": {
+    "type": "url",
+    "template": "smartdrive://friendshare/browse?shareId=${r1}",
+    "packageName": "com.alicloud.databox",
+    "action": "android.intent.action.VIEW"
+  },
+  "createdAt": 1796742198763
+}

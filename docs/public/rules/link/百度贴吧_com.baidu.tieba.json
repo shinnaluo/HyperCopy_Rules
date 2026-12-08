@@ -1,0 +1,21 @@
+{
+  "id": "tieba",
+  "name": "百度贴吧",
+  "category": "link",
+  "actionMode": "parse_and_open",
+  "matchRegex": ".*tieba\\.baidu\\.com/p/\\d+.*",
+  "parameterRegex": "tieba\\.baidu\\.com/p/(\\d+)",
+  "triggerRegexes": [
+    ".*tieba\\.baidu\\.com/p/\\d+.*"
+  ],
+  "extractionRegexes": [
+    "tieba\\.baidu\\.com/p/(\\d+)"
+  ],
+  "target": {
+    "type": "url",
+    "template": "com.baidu.tieba://unidispatch/pb?tid=${r1}",
+    "packageName": "com.baidu.tieba",
+    "action": "android.intent.action.VIEW"
+  },
+  "createdAt": 1796742198763
+}

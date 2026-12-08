@@ -3,10 +3,12 @@
   "name": "闲鱼",
   "category": "link",
   "actionMode": "direct_open",
-  "matchRegex": ".*(?:goofish\\.com|2\\.taobao\\.com).*",
+  "matchRegex": "^(?=[\\s\\S]*闲鱼)[\\s\\S]*[/.]tb\\.cn/",
   "parameterRegex": "",
   "triggerRegexes": [
-    ".*(?:goofish\\.com|2\\.taobao\\.com).*"
+    "^(?=[\\s\\S]*闲鱼)[\\s\\S]*[/.]tb\\.cn/",
+    ".*goofish\\.com.*",
+    ".*2\\.taobao\\.com.*"
   ],
   "target": {
     "type": "url",
