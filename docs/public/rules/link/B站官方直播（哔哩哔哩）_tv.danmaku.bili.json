@@ -1,0 +1,21 @@
+{
+  "id": "bili_official_live",
+  "name": "B站官方直播（哔哩哔哩）",
+  "category": "link",
+  "actionMode": "parse_and_open",
+  "matchRegex": ".*live\\.bilibili\\.com/(?:h5/)?\\d+.*",
+  "parameterRegex": "live\\.bilibili\\.com/(?:h5/)?(\\d+)",
+  "triggerRegexes": [
+    ".*live\\.bilibili\\.com/(?:h5/)?\\d+.*"
+  ],
+  "extractionRegexes": [
+    "live\\.bilibili\\.com/(?:h5/)?(\\d+)"
+  ],
+  "target": {
+    "type": "url",
+    "template": "bilibili://live/${r1}",
+    "packageName": "tv.danmaku.bili",
+    "action": "android.intent.action.VIEW"
+  },
+  "createdAt": 1796730000100
+}

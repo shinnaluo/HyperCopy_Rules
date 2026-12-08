@@ -1,0 +1,22 @@
+{
+  "id": "douyin_lite_short",
+  "name": "抖音短链（抖音极速版）",
+  "category": "link",
+  "actionMode": "webview_resolve_and_open",
+  "matchRegex": ".*v\\.douyin\\.com.*",
+  "parameterRegex": "/(?:note|video)/([^/?#]+)",
+  "triggerRegexes": [
+    ".*v\\.douyin\\.com.*"
+  ],
+  "extractionRegexes": [
+    "/(?:note|video)/([^/?#]+)"
+  ],
+  "parseAfterRedirect": true,
+  "target": {
+    "type": "url",
+    "template": "snssdk2329://aweme/detail/${r1}",
+    "packageName": "com.ss.android.ugc.aweme.lite",
+    "action": "android.intent.action.VIEW"
+  },
+  "createdAt": 1796730000600
+}

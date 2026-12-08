@@ -327,5 +327,80 @@
       "template": "https://www.mgtv.com/b/123456/7891011.html",
       "packageName": "com.hunantv.imgo.activity"
     }
+  },
+  {
+    "file": "link/B站官方视频（哔哩哔哩）_tv.danmaku.bili.json",
+    "input": "https://www.bilibili.com/video/BV1xx411c7mD?share_source=copy_web",
+    "expect": {
+      "matched": true,
+      "template": "bilibili://video/BV1xx411c7mD",
+      "packageName": "tv.danmaku.bili"
+    }
+  },
+  {
+    "file": "link/B站官方直播（哔哩哔哩）_tv.danmaku.bili.json",
+    "input": "https://live.bilibili.com/12345?broadcast_type=0",
+    "expect": {
+      "matched": true,
+      "template": "bilibili://live/12345",
+      "packageName": "tv.danmaku.bili"
+    }
+  },
+  {
+    "file": "link/B站官方动态（哔哩哔哩）_tv.danmaku.bili.json",
+    "input": "https://t.bilibili.com/1234567890",
+    "expect": {
+      "matched": true,
+      "template": "bilibili://following/detail/1234567890",
+      "packageName": "tv.danmaku.bili"
+    }
+  },
+  {
+    "file": "link/B站官方短链（哔哩哔哩）_tv.danmaku.bili.json",
+    "input": "https://b23.tv/AbCdEfG",
+    "redirectUrl": "https://www.bilibili.com/video/BV1xx411c7mD",
+    "expect": {
+      "matched": true,
+      "template": "bilibili://video/BV1xx411c7mD",
+      "packageName": "tv.danmaku.bili"
+    }
+  },
+  {
+    "file": "link/B站国际版视频（哔哩哔哩国际版）_com.bilibili.app.in.json",
+    "input": "https://www.bilibili.com/video/av170001",
+    "expect": {
+      "matched": true,
+      "template": "bilibili://video/av170001",
+      "packageName": "com.bilibili.app.in"
+    }
+  },
+  {
+    "file": "link/B站国际版短链（哔哩哔哩国际版）_com.bilibili.app.in.json",
+    "input": "https://b23.tv/AbCdEfG",
+    "redirectUrl": "https://www.bilibili.com/video/BV1xx411c7mD",
+    "expect": {
+      "matched": true,
+      "template": "bilibili://video/BV1xx411c7mD",
+      "packageName": "com.bilibili.app.in"
+    }
+  },
+  {
+    "file": "link/抖音短链（抖音极速版）_com.ss.android.ugc.aweme.lite.json",
+    "input": "https://v.douyin.com/iRNBho6u/",
+    "redirectUrl": "https://www.douyin.com/video/7300000000000000000",
+    "expect": {
+      "matched": true,
+      "template": "snssdk2329://aweme/detail/7300000000000000000",
+      "packageName": "com.ss.android.ugc.aweme.lite"
+    }
+  },
+  {
+    "file": "link/抖音长链（抖音极速版）_com.ss.android.ugc.aweme.lite.json",
+    "input": "https://www.douyin.com/video/7301234567890123456",
+    "expect": {
+      "matched": true,
+      "template": "snssdk2329://aweme/detail/7301234567890123456",
+      "packageName": "com.ss.android.ugc.aweme.lite"
+    }
   }
 ]

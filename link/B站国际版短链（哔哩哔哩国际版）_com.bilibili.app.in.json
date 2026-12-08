@@ -1,0 +1,22 @@
+{
+  "id": "bili_intl_short",
+  "name": "B站国际版短链（哔哩哔哩国际版）",
+  "category": "link",
+  "actionMode": "webview_resolve_and_open",
+  "matchRegex": ".*b23\\.tv.*",
+  "parameterRegex": "/(video|bangumi|opus)/([A-Za-z0-9]+)",
+  "triggerRegexes": [
+    ".*b23\\.tv.*"
+  ],
+  "extractionRegexes": [
+    "/(video|bangumi|opus)/([A-Za-z0-9]+)"
+  ],
+  "parseAfterRedirect": true,
+  "target": {
+    "type": "url",
+    "template": "bilibili://${r1_1}/${r1_2}",
+    "packageName": "com.bilibili.app.in",
+    "action": "android.intent.action.VIEW"
+  },
+  "createdAt": 1796730000500
+}

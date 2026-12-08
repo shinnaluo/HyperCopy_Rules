@@ -1,0 +1,21 @@
+{
+  "id": "bili_official_dynamic",
+  "name": "B站官方动态（哔哩哔哩）",
+  "category": "link",
+  "actionMode": "parse_and_open",
+  "matchRegex": ".*[tm]\\.bilibili\\.com/(?:opus/|dynamic/)?\\d+.*",
+  "parameterRegex": "[tm]\\.bilibili\\.com/(?:opus/|dynamic/)?(\\d+)",
+  "triggerRegexes": [
+    ".*[tm]\\.bilibili\\.com/(?:opus/|dynamic/)?\\d+.*"
+  ],
+  "extractionRegexes": [
+    "[tm]\\.bilibili\\.com/(?:opus/|dynamic/)?(\\d+)"
+  ],
+  "target": {
+    "type": "url",
+    "template": "bilibili://following/detail/${r1}",
+    "packageName": "tv.danmaku.bili",
+    "action": "android.intent.action.VIEW"
+  },
+  "createdAt": 1796730000200
+}

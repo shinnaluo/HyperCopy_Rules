@@ -1,0 +1,22 @@
+{
+  "id": "bili_official_short",
+  "name": "B站官方短链（哔哩哔哩）",
+  "category": "link",
+  "actionMode": "webview_resolve_and_open",
+  "matchRegex": ".*b23\\.tv.*",
+  "parameterRegex": "/(video|bangumi|opus)/([A-Za-z0-9]+)",
+  "triggerRegexes": [
+    ".*b23\\.tv.*"
+  ],
+  "extractionRegexes": [
+    "/(video|bangumi|opus)/([A-Za-z0-9]+)"
+  ],
+  "parseAfterRedirect": true,
+  "target": {
+    "type": "url",
+    "template": "bilibili://${r1_1}/${r1_2}",
+    "packageName": "tv.danmaku.bili",
+    "action": "android.intent.action.VIEW"
+  },
+  "createdAt": 1796730000300
+}

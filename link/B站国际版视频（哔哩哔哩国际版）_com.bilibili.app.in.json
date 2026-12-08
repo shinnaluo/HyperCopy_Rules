@@ -1,0 +1,21 @@
+{
+  "id": "bili_intl_video",
+  "name": "B站国际版视频（哔哩哔哩国际版）",
+  "category": "link",
+  "actionMode": "parse_and_open",
+  "matchRegex": ".*bilibili\\.com/video/(?:BV[0-9A-Za-z]+|av\\d+).*",
+  "parameterRegex": "(BV[0-9A-Za-z]+|av\\d+)",
+  "triggerRegexes": [
+    ".*bilibili\\.com/video/(?:BV[0-9A-Za-z]+|av\\d+).*"
+  ],
+  "extractionRegexes": [
+    "(BV[0-9A-Za-z]+|av\\d+)"
+  ],
+  "target": {
+    "type": "url",
+    "template": "bilibili://video/${r1}",
+    "packageName": "com.bilibili.app.in",
+    "action": "android.intent.action.VIEW"
+  },
+  "createdAt": 1796730000400
+}
