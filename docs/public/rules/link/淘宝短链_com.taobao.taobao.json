@@ -3,10 +3,10 @@
   "name": "淘宝短链",
   "category": "link",
   "actionMode": "direct_open",
-  "matchRegex": "^(?![\\s\\S]*闲鱼)[\\s\\S]*[/.]tb\\.cn/",
+  "matchRegex": ".*[/.]tb\\.cn/",
   "parameterRegex": "",
   "triggerRegexes": [
-    "^(?![\\s\\S]*闲鱼)[\\s\\S]*[/.]tb\\.cn/"
+    ".*[/.]tb\\.cn/"
   ],
   "target": {
     "type": "url",
@@ -14,5 +14,6 @@
     "packageName": "com.taobao.taobao",
     "action": "android.intent.action.VIEW"
   },
-  "createdAt": 1796724126457
+  "createdAt": 1796724126457,
+  "extractionRegexes": []
 }

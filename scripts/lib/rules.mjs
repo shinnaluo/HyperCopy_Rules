@@ -110,6 +110,7 @@ export const RULE_ORDER = [
   'B站视频',
   'B站直播',
   'B站动态',
+  'B站短链',
   'B站',
   'B站官方视频',
   'B站官方直播',
@@ -141,11 +142,12 @@ export const RULE_ORDER = [
   '中国移动云盘',
   '天翼云盘（云取）',
   '天翼云盘',
+  // 闲鱼排在淘宝前面：带闲鱼特征的 tb.cn 归闲鱼，其余仍由淘宝兜底
+  '闲鱼',
   '淘宝短链',
   '淘宝长链',
   '天猫长链',
   '淘口令',
-  '闲鱼',
   '拼多多链接',
   '京东',
   '1688',
@@ -178,14 +180,25 @@ export const RULE_ORDER = [
   '大众点评',
   '酷安',
   '高德地址跳转',
+  '快递100-首页',
   '快递100',
 ]
 
 const CATCH_ALL = ['浏览器', 'Chrome']
 
+/** 规则名允许带括号别名（如「B站官方视频（哔哩哔哩）」），查顺序表时先去掉括号部分。 */
+function orderKey(displayName) {
+  return (displayName || '').replace(/[（(][^）)]*[）)]/g, '').trim()
+}
+
 function orderWeight(displayName) {
-  if (CATCH_ALL.includes(displayName)) return 900
-  const index = RULE_ORDER.indexOf(displayName)
+  // 先按完整名字查（「115分享链接（无访问码）」和「115分享链接」是两条不同的规则）；
+  // 查不到再退回去掉括号的短名，兼容「B站官方视频（哔哩哔哩）」这类别名文件。
+  const exact = RULE_ORDER.indexOf(displayName)
+  if (exact !== -1) return exact
+  const key = orderKey(displayName)
+  if (CATCH_ALL.includes(key)) return 900
+  const index = RULE_ORDER.indexOf(key)
   return index === -1 ? 500 : index
 }
 
@@ -196,14 +209,24 @@ function compareByOrder(a, b) {
 }
 
 const URL_PLACEHOLDER = /\$\{url:([^}]+)\}/g
-const TEMPLATE_PLACEHOLDER = /\$\{(?:raw:)?[^}]+\}/g
+const URLENC_PLACEHOLDER = /\$\{urlenc:([^}]+)\}/g
+const TEMPLATE_PLACEHOLDER = /\$\{(?:raw:|urlenc:)?[^}]+\}/g
 const FIRST_URL = /https?:\/\/[^\s"'<>]+/
 
 const javaEncode = (value) => encodeURIComponent(value)
 
-/** 与 RuleTarget.resolveTemplate 一致：先展开 ${url:key}，再逐个变量替换，最后清掉未解析的占位符。 */
+/**
+ * 与 RuleTarget.resolveTemplate 一致：先展开 ${urlenc:key}（取链接并编码，用于塞进 query 参数），
+ * 再展开 ${url:key}，然后逐个变量替换，最后清掉未解析的占位符。
+ */
 export function resolveTemplate(template, parameters) {
-  const urlResolved = (template || '').replace(URL_PLACEHOLDER, (_match, key) => {
+  const encoded = (template || '').replace(URLENC_PLACEHOLDER, (_match, key) => {
+    const raw = parameters[key]
+    if (raw === undefined) return ''
+    const first = raw.match(FIRST_URL)
+    return javaEncode(first ? first[0] : raw)
+  })
+  const urlResolved = encoded.replace(URL_PLACEHOLDER, (_match, key) => {
     const raw = parameters[key]
     if (raw === undefined) return ''
     const first = raw.match(FIRST_URL)
@@ -286,7 +309,7 @@ export function simulate(rule, text, extraParameters = {}) {
 export function templateVariables(template) {
   const names = new Set()
   for (const match of (template || '').matchAll(/\$\{([^}]+)\}/g)) {
-    names.add(match[1].replace(/^raw:/, '').replace(/^url:/, ''))
+    names.add(match[1].replace(/^raw:/, '').replace(/^urlenc:/, '').replace(/^url:/, ''))
   }
   return [...names]
 }

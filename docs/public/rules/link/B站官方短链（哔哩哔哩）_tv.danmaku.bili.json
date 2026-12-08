@@ -4,17 +4,17 @@
   "category": "link",
   "actionMode": "webview_resolve_and_open",
   "matchRegex": ".*(?:b23\\.tv|bili22\\.cn|bili23\\.cn|bili33\\.cn|bili2233\\.cn).*",
-  "parameterRegex": "/(video|bangumi|opus)/([A-Za-z0-9]+)",
+  "parameterRegex": "/(video|bangumi/play|opus)/([A-Za-z0-9]+)",
   "triggerRegexes": [
     ".*(?:b23\\.tv|bili22\\.cn|bili23\\.cn|bili33\\.cn|bili2233\\.cn).*"
   ],
   "extractionRegexes": [
-    "/(video|bangumi|opus)/([A-Za-z0-9]+)"
+    "/(video|bangumi/play|opus)/([A-Za-z0-9]+)"
   ],
   "parseAfterRedirect": true,
   "target": {
     "type": "url",
-    "template": "bilibili://${r1_1}/${r1_2}",
+    "template": "bilibili://${raw:r1_1}/${r1_2}",
     "packageName": "tv.danmaku.bili",
     "action": "android.intent.action.VIEW"
   },

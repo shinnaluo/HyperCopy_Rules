@@ -4,12 +4,12 @@
   "category": "link",
   "actionMode": "parse_and_open",
   "matchRegex": ".*kurobbs\\.com.*",
-  "parameterRegex": "[?&]postId=(\\d+)",
+  "parameterRegex": "(?:postId=|/(?:mc|post|article)/)(\\d+)",
   "triggerRegexes": [
     ".*kurobbs\\.com.*"
   ],
   "extractionRegexes": [
-    "[?&]postId=(\\d+)"
+    "(?:postId=|/(?:mc|post|article)/)(\\d+)"
   ],
   "target": {
     "type": "url",

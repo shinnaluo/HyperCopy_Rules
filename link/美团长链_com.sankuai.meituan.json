@@ -3,16 +3,17 @@
   "name": "美团长链",
   "category": "link",
   "actionMode": "direct_open",
-  "matchRegex": ".*(?:i\\.meituan\\.com|www\\.meituan\\.com|meituan\\.com)/.*",
+  "matchRegex": ".*(?:i\\.meituan\\.com|meituan\\.com)/.*",
   "parameterRegex": "",
   "triggerRegexes": [
-    ".*(?:i\\.meituan\\.com|www\\.meituan\\.com|meituan\\.com)/.*"
+    ".*(?:i\\.meituan\\.com|meituan\\.com)/.*"
   ],
   "target": {
     "type": "url",
-    "template": "imeituan://www.meituan.com/web?notitlebar=1&url=${url:input}",
+    "template": "imeituan://www.meituan.com/web?notitlebar=1&url=${urlenc:input}",
     "packageName": "com.sankuai.meituan",
     "action": "android.intent.action.VIEW"
   },
-  "createdAt": 1796728273444
+  "createdAt": 1796728273444,
+  "extractionRegexes": []
 }

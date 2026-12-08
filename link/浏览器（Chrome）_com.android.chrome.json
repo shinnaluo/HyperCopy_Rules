@@ -1,0 +1,19 @@
+{
+  "id": "browser_chrome",
+  "name": "浏览器",
+  "category": "link",
+  "actionMode": "direct_open",
+  "matchRegex": "https?://[^\\s]+",
+  "parameterRegex": "",
+  "triggerRegexes": [
+    "https?://[^\\s]+"
+  ],
+  "target": {
+    "type": "url",
+    "template": "${url:input}",
+    "packageName": "com.android.chrome",
+    "action": "android.intent.action.VIEW"
+  },
+  "createdAt": 1796744995605,
+  "extractionRegexes": []
+}

@@ -91,7 +91,7 @@ function checkRule(item, issues) {
   const template = rule.target?.template || ''
   const variables = templateVariables(template)
   for (const name of variables) {
-    if (name === 'input' || name === 'redirectUrl') continue
+    if (name === 'input' || name === 'redirectUrl' || name === 'code') continue
     const p = name.match(/^p(\d+)$/)
     const r = name.match(/^r(\d+)(?:_(\d+))?$/)
     if (p) {

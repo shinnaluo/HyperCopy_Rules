@@ -3,10 +3,10 @@
   "name": "B站",
   "category": "link",
   "actionMode": "direct_open",
-  "matchRegex": ".*(?:bilibili\\.com|bilibili\\.cn|bilibili\\.tv|m\\.acg\\.tv|bilibili\\.smgbb\\.cn|b23\\.tv|bili22\\.cn|bili23\\.cn|bili33\\.cn|bili2233\\.cn).*",
+  "matchRegex": ".*(?:bilibili\\.com|bilibili\\.cn|bilibili\\.tv|m\\.acg\\.tv|bilibili\\.smgbb\\.cn).*",
   "parameterRegex": "",
   "triggerRegexes": [
-    ".*(?:bilibili\\.com|bilibili\\.cn|bilibili\\.tv|m\\.acg\\.tv|bilibili\\.smgbb\\.cn|b23\\.tv|bili22\\.cn|bili23\\.cn|bili33\\.cn|bili2233\\.cn).*"
+    ".*(?:bilibili\\.com|bilibili\\.cn|bilibili\\.tv|m\\.acg\\.tv|bilibili\\.smgbb\\.cn).*"
   ],
   "target": {
     "type": "url",
@@ -14,5 +14,6 @@
     "packageName": "com.example.piliplus",
     "action": "android.intent.action.VIEW"
   },
-  "createdAt": 1796724126457
+  "createdAt": 1796724126457,
+  "extractionRegexes": []
 }

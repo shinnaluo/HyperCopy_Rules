@@ -1,0 +1,22 @@
+{
+  "id": "bili_short_plus",
+  "name": "B站短链",
+  "category": "link",
+  "actionMode": "webview_resolve_and_open",
+  "matchRegex": ".*(?:b23\\.tv|bili22\\.cn|bili23\\.cn|bili33\\.cn|bili2233\\.cn).*",
+  "parameterRegex": "/(video|bangumi/play|opus)/([A-Za-z0-9]+)",
+  "triggerRegexes": [
+    ".*(?:b23\\.tv|bili22\\.cn|bili23\\.cn|bili33\\.cn|bili2233\\.cn).*"
+  ],
+  "extractionRegexes": [
+    "/(video|bangumi/play|opus)/([A-Za-z0-9]+)"
+  ],
+  "parseAfterRedirect": true,
+  "target": {
+    "type": "url",
+    "template": "bilibili://${raw:r1_1}/${r1_2}",
+    "packageName": "com.example.piliplus",
+    "action": "android.intent.action.VIEW"
+  },
+  "createdAt": 1796744995603
+}

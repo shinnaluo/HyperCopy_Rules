@@ -14,5 +14,6 @@
     "packageName": "com.xunmeng.pinduoduo",
     "action": "android.intent.action.VIEW"
   },
-  "createdAt": 1782844051565
+  "createdAt": 1782844051565,
+  "extractionRegexes": []
 }

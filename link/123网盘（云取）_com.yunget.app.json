@@ -3,12 +3,10 @@
   "name": "123网盘（云取）",
   "category": "link",
   "actionMode": "direct_open",
-  "matchRegex": ".*123pan\\.com.*",
+  "matchRegex": "^(?![\\s\\S]*(?:pwd=|password=|提取码|访问码))[\\s\\S]*(?:123pan\\.com|123pan\\.cn|123(?:684|865|952|592)\\.com)",
   "parameterRegex": "",
   "triggerRegexes": [
-    ".*123pan\\.com.*",
-    ".*123pan\\.cn.*",
-    ".*123\\d{3}\\.com.*"
+    "^(?![\\s\\S]*(?:pwd=|password=|提取码|访问码))[\\s\\S]*(?:123pan\\.com|123pan\\.cn|123(?:684|865|952|592)\\.com)"
   ],
   "target": {
     "type": "url",
@@ -16,5 +14,6 @@
     "packageName": "com.yunget.app",
     "action": "android.intent.action.VIEW"
   },
-  "createdAt": 1796724126457
+  "createdAt": 1796724126457,
+  "extractionRegexes": []
 }

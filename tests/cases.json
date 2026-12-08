@@ -19,9 +19,7 @@
     "file": "link/B站_com.example.piliplus.json",
     "input": "https://b23.tv/AbCdEfG",
     "expect": {
-      "matched": true,
-      "template": "https://b23.tv/AbCdEfG",
-      "packageName": "com.example.piliplus"
+      "matched": false
     }
   },
   {
@@ -63,7 +61,7 @@
     "input": "浙江省台州市玉环市芦浦镇医药包装工业园区",
     "expect": {
       "matched": true,
-      "template": "androidamap://poi?keywords=浙江省台州市玉环市芦浦镇医药包装工业园区",
+      "template": "androidamap://poi?keywords=%E6%B5%99%E6%B1%9F%E7%9C%81%E5%8F%B0%E5%B7%9E%E5%B8%82%E7%8E%89%E7%8E%AF%E5%B8%82%E8%8A%A6%E6%B5%A6%E9%95%87%E5%8C%BB%E8%8D%AF%E5%8C%85%E8%A3%85%E5%B7%A5%E4%B8%9A%E5%9B%AD%E5%8C%BA",
       "packageName": "com.autonavi.minimap"
     }
   },
@@ -193,7 +191,7 @@
     "input": "https://i.meituan.com/awp/hfe/block/index.html?url=abc",
     "expect": {
       "matched": true,
-      "template": "imeituan://www.meituan.com/web?notitlebar=1&url=https://i.meituan.com/awp/hfe/block/index.html?url=abc",
+      "template": "imeituan://www.meituan.com/web?notitlebar=1&url=https%3A%2F%2Fi.meituan.com%2Fawp%2Fhfe%2Fblock%2Findex.html%3Furl%3Dabc",
       "packageName": "com.sankuai.meituan"
     }
   },
@@ -416,7 +414,9 @@
     "file": "link/淘宝短链_com.taobao.taobao.json",
     "input": "【闲鱼】我在闲鱼发布了宝贝 https://m.tb.cn/h.5AbCdEf 快来捡漏",
     "expect": {
-      "matched": false
+      "matched": true,
+      "template": "https://m.tb.cn/h.5AbCdEf",
+      "packageName": "com.taobao.taobao"
     }
   },
   {
@@ -424,7 +424,7 @@
     "input": "【闲鱼】我在闲鱼发布了宝贝 https://m.tb.cn/h.5AbCdEf 快来捡漏",
     "expect": {
       "matched": true,
-      "template": "fleamarket://2.taobao.com/onepiece?h5Url=https://m.tb.cn/h.5AbCdEf",
+      "template": "fleamarket://2.taobao.com/onepiece?h5Url=https%3A%2F%2Fm.tb.cn%2Fh.5AbCdEf",
       "packageName": "com.taobao.idlefish"
     }
   },
@@ -433,7 +433,7 @@
     "input": "https://dpurl.cn/AbCdEfGh",
     "expect": {
       "matched": true,
-      "template": "imeituan://www.meituan.com/web?notitlebar=1&url=https://dpurl.cn/AbCdEfGh",
+      "template": "imeituan://www.meituan.com/web?notitlebar=1&url=https%3A%2F%2Fdpurl.cn%2FAbCdEfGh",
       "packageName": "com.sankuai.meituan"
     }
   },
@@ -442,7 +442,7 @@
     "input": "美团外卖红包 满30减15 https://dpurl.cn/AbCdEfGh",
     "expect": {
       "matched": true,
-      "template": "meituanwaimai://waimai.meituan.com/browser?inner_url=https://dpurl.cn/AbCdEfGh",
+      "template": "meituanwaimai://waimai.meituan.com/browser?inner_url=https%3A%2F%2Fdpurl.cn%2FAbCdEfGh",
       "packageName": "com.sankuai.meituan.takeoutnew"
     }
   },
@@ -487,7 +487,7 @@
     "input": "https://detail.1688.com/offer/123456789.html",
     "expect": {
       "matched": true,
-      "template": "wireless1688://ma.m.1688.com/plugin?url=https://detail.1688.com/offer/123456789.html",
+      "template": "wireless1688://ma.m.1688.com/plugin?url=https%3A%2F%2Fdetail.1688.com%2Foffer%2F123456789.html",
       "packageName": "com.alibaba.wireless"
     }
   },
@@ -537,8 +537,136 @@
     "file": "link/B站_com.example.piliplus.json",
     "input": "https://bili2233.cn/AbCdEf",
     "expect": {
+      "matched": false
+    }
+  },
+  {
+    "file": "link/闲鱼_com.taobao.idlefish.json",
+    "input": "我买的这个淘宝链接 https://m.tb.cn/h.5AbCdEf 挺好，闲鱼上也有同款",
+    "expect": {
+      "matched": false
+    }
+  },
+  {
+    "file": "link/淘宝短链_com.taobao.taobao.json",
+    "input": "我买的这个淘宝链接 https://m.tb.cn/h.5AbCdEf 挺好，闲鱼上也有同款",
+    "expect": {
       "matched": true,
-      "template": "https://bili2233.cn/AbCdEf",
+      "template": "https://m.tb.cn/h.5AbCdEf",
+      "packageName": "com.taobao.taobao"
+    }
+  },
+  {
+    "file": "text/高德地址跳转_com.autonavi.minimap.json",
+    "input": "明天上午九点去市里开会，记得带上资料和合同",
+    "expect": {
+      "matched": false
+    }
+  },
+  {
+    "file": "link/京东_com.jingdong.app.mall.json",
+    "input": "https://abcjd.com/item/1",
+    "expect": {
+      "matched": false
+    }
+  },
+  {
+    "file": "link/123网盘_com.mfcloudcalculate.networkdisk.json",
+    "input": "https://www.123456.com/s/abc",
+    "expect": {
+      "matched": false
+    }
+  },
+  {
+    "file": "link/115分享链接（云取）_com.yunget.app.json",
+    "input": "https://115.com/s/sw1234#abcd",
+    "expect": {
+      "matched": false
+    }
+  },
+  {
+    "file": "link/百度网盘（云取）_com.yunget.app.json",
+    "input": "链接: https://pan.baidu.com/s/1AbCdEfGh 提取码：ab12",
+    "expect": {
+      "matched": false
+    }
+  },
+  {
+    "file": "link/阿里云盘（云取）_com.yunget.app.json",
+    "input": "https://www.alipan.com/s/AbCd1234 提取码: xy99",
+    "expect": {
+      "matched": false
+    }
+  },
+  {
+    "file": "link/阿里云盘分享（带提取码）_com.alicloud.databox.json",
+    "input": "https://www.alipan.com/s/AbCd1234 解压密码：1234",
+    "expect": {
+      "matched": false
+    }
+  },
+  {
+    "file": "link/123网盘_com.mfcloudcalculate.networkdisk.json",
+    "input": "https://www.123pan.com/s/abcd-1234 提取码：ab12",
+    "expect": {
+      "matched": true,
+      "template": "pan://umeng.com/share/list?sharePwd=ab12&_sdk_=umeng&action=share_list&shareKey=abcd-1234",
+      "packageName": "com.mfcloudcalculate.networkdisk"
+    }
+  },
+  {
+    "file": "link/库街区_com.kurogame.kjq.json",
+    "input": "https://www.kurobbs.com/mc/post/1234567890",
+    "expect": {
+      "matched": true,
+      "template": "kjq://home/post/postDetail?postId=1234567890",
+      "packageName": "com.kurogame.kjq"
+    }
+  },
+  {
+    "file": "link/美团外卖_com.sankuai.meituan.takeoutnew.json",
+    "input": "https://waimai.meituan.com/restaurant/123456",
+    "expect": {
+      "matched": true,
+      "template": "meituanwaimai://waimai.meituan.com/browser?inner_url=https%3A%2F%2Fwaimai.meituan.com%2Frestaurant%2F123456",
+      "packageName": "com.sankuai.meituan.takeoutnew"
+    }
+  },
+  {
+    "file": "link/B站短链_com.example.piliplus.json",
+    "input": "https://b23.tv/AbCdEfG",
+    "redirectUrl": "https://www.bilibili.com/video/BV1xx411c7mD",
+    "expect": {
+      "matched": true,
+      "template": "bilibili://video/BV1xx411c7mD",
+      "packageName": "com.example.piliplus"
+    }
+  },
+  {
+    "file": "link/B站短链_com.example.piliplus.json",
+    "input": "https://b23.tv/AbCdEfG",
+    "redirectUrl": "https://www.bilibili.com/bangumi/play/ep123456",
+    "expect": {
+      "matched": true,
+      "template": "bilibili://bangumi/play/ep123456",
+      "packageName": "com.example.piliplus"
+    }
+  },
+  {
+    "file": "link/浏览器（Chrome）_com.android.chrome.json",
+    "input": "https://example.com/article/123",
+    "expect": {
+      "matched": true,
+      "template": "https://example.com/article/123",
+      "packageName": "com.android.chrome"
+    }
+  },
+  {
+    "file": "link/B站_com.example.piliplus.json",
+    "input": "https://www.bilibili.com/bangumi/play/ep123456",
+    "expect": {
+      "matched": true,
+      "template": "https://www.bilibili.com/bangumi/play/ep123456",
       "packageName": "com.example.piliplus"
     }
   }

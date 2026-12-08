@@ -3,17 +3,17 @@
   "name": "高德地图地址跳转",
   "category": "address",
   "actionMode": "direct_open",
-  "matchRegex": "(?=.*(地址|省|市|镇)).{10,}",
+  "matchRegex": "^(?![\\s\\S]*https?://)(?=[\\s\\S]*(?:省|市|区|县|镇|乡))(?=[\\s\\S]*(?:路|街|道|巷|号|小区|大厦|广场|园区|工业区|村|楼|栋|单元|室))[\\s\\S]{8,300}$",
   "parameterRegex": "(.+)",
   "triggerRegexes": [
-    "(?=.*(地址|省|市|镇)).{10,}"
+    "^(?![\\s\\S]*https?://)(?=[\\s\\S]*(?:省|市|区|县|镇|乡))(?=[\\s\\S]*(?:路|街|道|巷|号|小区|大厦|广场|园区|工业区|村|楼|栋|单元|室))[\\s\\S]{8,300}$"
   ],
   "extractionRegexes": [
     "(.+)"
   ],
   "target": {
     "type": "url",
-    "template": "androidamap://poi?keywords=${input}",
+    "template": "androidamap://poi?keywords=${r1}",
     "packageName": "com.autonavi.minimap",
     "action": "android.intent.action.VIEW"
   },

@@ -14,5 +14,6 @@
     "packageName": "com.xunlei.downloadprovider",
     "action": "android.intent.action.VIEW"
   },
-  "createdAt": 1796487053969
+  "createdAt": 1796487053969,
+  "extractionRegexes": []
 }

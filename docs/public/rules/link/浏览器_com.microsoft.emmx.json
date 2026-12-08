@@ -14,5 +14,6 @@
     "packageName": "com.microsoft.emmx",
     "action": "android.intent.action.VIEW"
   },
-  "createdAt": 1796487002881
+  "createdAt": 1796487002881,
+  "extractionRegexes": []
 }

@@ -14,5 +14,6 @@
     "packageName": "com.baidu.netdisk",
     "action": "android.intent.action.VIEW"
   },
-  "createdAt": 1785929387000
+  "createdAt": 1785929387000,
+  "extractionRegexes": []
 }

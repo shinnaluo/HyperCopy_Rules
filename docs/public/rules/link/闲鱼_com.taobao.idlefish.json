@@ -3,18 +3,19 @@
   "name": "闲鱼",
   "category": "link",
   "actionMode": "direct_open",
-  "matchRegex": "^(?=[\\s\\S]*闲鱼)[\\s\\S]*[/.]tb\\.cn/",
+  "matchRegex": "^(?=[\\s\\S]*(?:【闲鱼】|闲鱼[^\\n]{0,8}(?:发布|捡漏|闲置|转卖)))[\\s\\S]*[/.]tb\\.cn/",
   "parameterRegex": "",
   "triggerRegexes": [
-    "^(?=[\\s\\S]*闲鱼)[\\s\\S]*[/.]tb\\.cn/",
+    "^(?=[\\s\\S]*(?:【闲鱼】|闲鱼[^\\n]{0,8}(?:发布|捡漏|闲置|转卖)))[\\s\\S]*[/.]tb\\.cn/",
     ".*goofish\\.com.*",
     ".*2\\.taobao\\.com.*"
   ],
   "target": {
     "type": "url",
-    "template": "fleamarket://2.taobao.com/onepiece?h5Url=${url:input}",
+    "template": "fleamarket://2.taobao.com/onepiece?h5Url=${urlenc:input}",
     "packageName": "com.taobao.idlefish",
     "action": "android.intent.action.VIEW"
   },
-  "createdAt": 1783616641063
+  "createdAt": 1783616641063,
+  "extractionRegexes": []
 }

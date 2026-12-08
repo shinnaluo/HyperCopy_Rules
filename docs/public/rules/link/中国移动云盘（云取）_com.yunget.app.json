@@ -14,5 +14,6 @@
     "packageName": "com.yunget.app",
     "action": "android.intent.action.VIEW"
   },
-  "createdAt": 1796724126457
+  "createdAt": 1796724126457,
+  "extractionRegexes": []
 }

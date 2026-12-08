@@ -3,16 +3,17 @@
   "name": "美团外卖",
   "category": "link",
   "actionMode": "direct_open",
-  "matchRegex": "^(?=[\\s\\S]*外卖)[\\s\\S]*dpurl\\.cn/",
+  "matchRegex": "^(?=[\\s\\S]*(?:外卖|waimai\\.meituan\\.com))[\\s\\S]*(?:dpurl\\.cn/|waimai\\.meituan\\.com/)",
   "parameterRegex": "",
   "triggerRegexes": [
-    "^(?=[\\s\\S]*外卖)[\\s\\S]*dpurl\\.cn/"
+    "^(?=[\\s\\S]*(?:外卖|waimai\\.meituan\\.com))[\\s\\S]*(?:dpurl\\.cn/|waimai\\.meituan\\.com/)"
   ],
   "target": {
     "type": "url",
-    "template": "meituanwaimai://waimai.meituan.com/browser?inner_url=${url:input}",
+    "template": "meituanwaimai://waimai.meituan.com/browser?inner_url=${urlenc:input}",
     "packageName": "com.sankuai.meituan.takeoutnew",
     "action": "android.intent.action.VIEW"
   },
-  "createdAt": 1796742198763
+  "createdAt": 1796742198763,
+  "extractionRegexes": []
 }

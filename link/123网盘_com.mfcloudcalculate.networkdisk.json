@@ -3,20 +3,17 @@
   "name": "123网盘",
   "category": "link",
   "actionMode": "parse_and_open",
-  "matchRegex": ".*123pan\\.com.*",
-  "parameterRegex": "\\/(?:s|123pan)\\/([^#&?.\\/\\s]+)",
+  "matchRegex": ".*(?:123pan\\.com|123pan\\.cn|123(?:684|865|952|592)\\.com).*",
+  "parameterRegex": "\\/s\\/([^#&?.\\/\\s]+)",
   "triggerRegexes": [
-    ".*123pan\\.com.*",
-    ".*123pan\\.cn.*",
-    ".*123\\d{3}\\.com.*"
+    ".*(?:123pan\\.com|123pan\\.cn|123(?:684|865|952|592)\\.com).*"
   ],
   "extractionRegexes": [
-    "\\/(?:s|123pan)\\/([^#&?.\\/\\s]+)",
-    "(?:[?&]pwd=|(?:提取码|访问码|密码)\\s*[:：]?\\s*)([^#&?\\s]+)"
+    "\\/s\\/([^#&?.\\/\\s]+)"
   ],
   "target": {
     "type": "url",
-    "template": "pan://umeng.com/share/list?sharePwd=${r2}&_sdk_=umeng&action=share_list&shareKey=${r1}",
+    "template": "pan://umeng.com/share/list?sharePwd=${code}&_sdk_=umeng&action=share_list&shareKey=${r1}",
     "packageName": "com.mfcloudcalculate.networkdisk",
     "action": "android.intent.action.VIEW"
   },

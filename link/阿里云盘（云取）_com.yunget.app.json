@@ -3,10 +3,10 @@
   "name": "阿里云盘（云取）",
   "category": "link",
   "actionMode": "direct_open",
-  "matchRegex": ".*(?:aliyundrive|alipan)\\.com.*",
+  "matchRegex": "^(?![\\s\\S]*(?:pwd=|password=|提取码|访问码))[\\s\\S]*(?:aliyundrive|alipan)\\.com",
   "parameterRegex": "",
   "triggerRegexes": [
-    ".*(?:aliyundrive|alipan)\\.com.*"
+    "^(?![\\s\\S]*(?:pwd=|password=|提取码|访问码))[\\s\\S]*(?:aliyundrive|alipan)\\.com"
   ],
   "target": {
     "type": "url",
@@ -14,5 +14,6 @@
     "packageName": "com.yunget.app",
     "action": "android.intent.action.VIEW"
   },
-  "createdAt": 1796724126457
+  "createdAt": 1796724126457,
+  "extractionRegexes": []
 }

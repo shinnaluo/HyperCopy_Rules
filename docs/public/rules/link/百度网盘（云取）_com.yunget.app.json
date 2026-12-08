@@ -3,10 +3,10 @@
   "name": "百度网盘（云取）",
   "category": "link",
   "actionMode": "direct_open",
-  "matchRegex": ".*(?:pan|yun)\\.baidu\\.com.*",
+  "matchRegex": "^(?![\\s\\S]*(?:pwd=|password=|提取码|访问码))[\\s\\S]*(?:pan|yun)\\.baidu\\.com",
   "parameterRegex": "",
   "triggerRegexes": [
-    ".*(?:pan|yun)\\.baidu\\.com.*"
+    "^(?![\\s\\S]*(?:pwd=|password=|提取码|访问码))[\\s\\S]*(?:pan|yun)\\.baidu\\.com"
   ],
   "target": {
     "type": "url",
@@ -14,5 +14,6 @@
     "packageName": "com.yunget.app",
     "action": "android.intent.action.VIEW"
   },
-  "createdAt": 1796724126457
+  "createdAt": 1796724126457,
+  "extractionRegexes": []
 }

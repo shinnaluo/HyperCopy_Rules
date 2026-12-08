@@ -10,9 +10,10 @@
   ],
   "target": {
     "type": "url",
-    "template": "wireless1688://ma.m.1688.com/plugin?url=${url:input}",
+    "template": "wireless1688://ma.m.1688.com/plugin?url=${urlenc:input}",
     "packageName": "com.alibaba.wireless",
     "action": "android.intent.action.VIEW"
   },
-  "createdAt": 1796742198763
+  "createdAt": 1796742198763,
+  "extractionRegexes": []
 }

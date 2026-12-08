@@ -10,9 +10,10 @@
   ],
   "target": {
     "type": "url",
-    "template": "qklink://www.uc.cn/b20b84fd735a8dd3f7541129bacc4e9a?action=open_url&url=${url:input}",
+    "template": "qklink://www.uc.cn/b20b84fd735a8dd3f7541129bacc4e9a?action=open_url&url=${urlenc:input}",
     "packageName": "com.quark.clouddrive",
     "action": "android.intent.action.VIEW"
   },
-  "createdAt": 1787748832718
+  "createdAt": 1787748832718,
+  "extractionRegexes": []
 }

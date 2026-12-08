@@ -27,6 +27,15 @@
     "file": "rules/link/B站动态_com.example.piliplus.json"
   },
   {
+    "id": "bili_short_plus",
+    "name": "B站短链",
+    "category": "link",
+    "packageName": "com.example.piliplus",
+    "actionMode": "webview_resolve_and_open",
+    "createdAt": 1796744995603,
+    "file": "rules/link/B站短链_com.example.piliplus.json"
+  },
+  {
     "id": "b_4",
     "name": "B站",
     "category": "link",
@@ -34,6 +43,60 @@
     "actionMode": "direct_open",
     "createdAt": 1796724126457,
     "file": "rules/link/B站_com.example.piliplus.json"
+  },
+  {
+    "id": "bili_official_video",
+    "name": "B站官方视频（哔哩哔哩）",
+    "category": "link",
+    "packageName": "tv.danmaku.bili",
+    "actionMode": "parse_and_open",
+    "createdAt": 1796730000000,
+    "file": "rules/link/B站官方视频（哔哩哔哩）_tv.danmaku.bili.json"
+  },
+  {
+    "id": "bili_official_live",
+    "name": "B站官方直播（哔哩哔哩）",
+    "category": "link",
+    "packageName": "tv.danmaku.bili",
+    "actionMode": "parse_and_open",
+    "createdAt": 1796730000100,
+    "file": "rules/link/B站官方直播（哔哩哔哩）_tv.danmaku.bili.json"
+  },
+  {
+    "id": "bili_official_dynamic",
+    "name": "B站官方动态（哔哩哔哩）",
+    "category": "link",
+    "packageName": "tv.danmaku.bili",
+    "actionMode": "parse_and_open",
+    "createdAt": 1796730000200,
+    "file": "rules/link/B站官方动态（哔哩哔哩）_tv.danmaku.bili.json"
+  },
+  {
+    "id": "bili_official_short",
+    "name": "B站官方短链（哔哩哔哩）",
+    "category": "link",
+    "packageName": "tv.danmaku.bili",
+    "actionMode": "webview_resolve_and_open",
+    "createdAt": 1796730000300,
+    "file": "rules/link/B站官方短链（哔哩哔哩）_tv.danmaku.bili.json"
+  },
+  {
+    "id": "bili_intl_video",
+    "name": "B站国际版视频（哔哩哔哩国际版）",
+    "category": "link",
+    "packageName": "com.bilibili.app.in",
+    "actionMode": "parse_and_open",
+    "createdAt": 1796730000400,
+    "file": "rules/link/B站国际版视频（哔哩哔哩国际版）_com.bilibili.app.in.json"
+  },
+  {
+    "id": "bili_intl_short",
+    "name": "B站国际版短链（哔哩哔哩国际版）",
+    "category": "link",
+    "packageName": "com.bilibili.app.in",
+    "actionMode": "webview_resolve_and_open",
+    "createdAt": 1796730000500,
+    "file": "rules/link/B站国际版短链（哔哩哔哩国际版）_com.bilibili.app.in.json"
   },
   {
     "id": "115_5",
@@ -243,6 +306,15 @@
     "file": "rules/link/天翼云盘_com.cn21.ecloud.json"
   },
   {
+    "id": "xianyu",
+    "name": "闲鱼",
+    "category": "link",
+    "packageName": "com.taobao.idlefish",
+    "actionMode": "direct_open",
+    "createdAt": 1783616641063,
+    "file": "rules/link/闲鱼_com.taobao.idlefish.json"
+  },
+  {
     "id": "taobao_4",
     "name": "淘宝短链",
     "category": "link",
@@ -277,15 +349,6 @@
     "actionMode": "direct_open",
     "createdAt": 1783668225675,
     "file": "rules/link/淘口令_com.taobao.taobao.json"
-  },
-  {
-    "id": "xianyu",
-    "name": "闲鱼",
-    "category": "link",
-    "packageName": "com.taobao.idlefish",
-    "actionMode": "direct_open",
-    "createdAt": 1783616641063,
-    "file": "rules/link/闲鱼_com.taobao.idlefish.json"
   },
   {
     "id": "pinduoduo_goods_parse_open",
@@ -585,60 +648,6 @@
     "file": "rules/text/快递100_com.Kingdee.Express.json"
   },
   {
-    "id": "bili_intl_short",
-    "name": "B站国际版短链（哔哩哔哩国际版）",
-    "category": "link",
-    "packageName": "com.bilibili.app.in",
-    "actionMode": "webview_resolve_and_open",
-    "createdAt": 1796730000500,
-    "file": "rules/link/B站国际版短链（哔哩哔哩国际版）_com.bilibili.app.in.json"
-  },
-  {
-    "id": "bili_intl_video",
-    "name": "B站国际版视频（哔哩哔哩国际版）",
-    "category": "link",
-    "packageName": "com.bilibili.app.in",
-    "actionMode": "parse_and_open",
-    "createdAt": 1796730000400,
-    "file": "rules/link/B站国际版视频（哔哩哔哩国际版）_com.bilibili.app.in.json"
-  },
-  {
-    "id": "bili_official_dynamic",
-    "name": "B站官方动态（哔哩哔哩）",
-    "category": "link",
-    "packageName": "tv.danmaku.bili",
-    "actionMode": "parse_and_open",
-    "createdAt": 1796730000200,
-    "file": "rules/link/B站官方动态（哔哩哔哩）_tv.danmaku.bili.json"
-  },
-  {
-    "id": "bili_official_live",
-    "name": "B站官方直播（哔哩哔哩）",
-    "category": "link",
-    "packageName": "tv.danmaku.bili",
-    "actionMode": "parse_and_open",
-    "createdAt": 1796730000100,
-    "file": "rules/link/B站官方直播（哔哩哔哩）_tv.danmaku.bili.json"
-  },
-  {
-    "id": "bili_official_short",
-    "name": "B站官方短链（哔哩哔哩）",
-    "category": "link",
-    "packageName": "tv.danmaku.bili",
-    "actionMode": "webview_resolve_and_open",
-    "createdAt": 1796730000300,
-    "file": "rules/link/B站官方短链（哔哩哔哩）_tv.danmaku.bili.json"
-  },
-  {
-    "id": "bili_official_video",
-    "name": "B站官方视频（哔哩哔哩）",
-    "category": "link",
-    "packageName": "tv.danmaku.bili",
-    "actionMode": "parse_and_open",
-    "createdAt": 1796730000000,
-    "file": "rules/link/B站官方视频（哔哩哔哩）_tv.danmaku.bili.json"
-  },
-  {
     "id": "emmx_31",
     "name": "浏览器",
     "category": "link",
@@ -646,5 +655,14 @@
     "actionMode": "direct_open",
     "createdAt": 1796487002881,
     "file": "rules/link/浏览器_com.microsoft.emmx.json"
+  },
+  {
+    "id": "browser_chrome",
+    "name": "浏览器（Chrome）",
+    "category": "link",
+    "packageName": "com.android.chrome",
+    "actionMode": "direct_open",
+    "createdAt": 1796744995605,
+    "file": "rules/link/浏览器（Chrome）_com.android.chrome.json"
   }
 ]
