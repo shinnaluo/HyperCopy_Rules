@@ -1,0 +1,21 @@
+{
+  "id": "netease_music_song",
+  "name": "网易云音乐",
+  "category": "link",
+  "actionMode": "parse_and_open",
+  "matchRegex": ".*music\\.163\\.com/(?:#/)?song.*",
+  "parameterRegex": "song(?:\\?id=|/)(\\d+)",
+  "triggerRegexes": [
+    ".*music\\.163\\.com/(?:#/)?song.*"
+  ],
+  "extractionRegexes": [
+    "song(?:\\?id=|/)(\\d+)"
+  ],
+  "target": {
+    "type": "url",
+    "template": "orpheus://song/${r1}",
+    "packageName": "com.netease.cloudmusic",
+    "action": "android.intent.action.VIEW"
+  },
+  "createdAt": 1796728273444
+}

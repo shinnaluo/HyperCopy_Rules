@@ -1,0 +1,19 @@
+{
+  "id": "weibo_short_tcn",
+  "name": "微博短链",
+  "category": "link",
+  "actionMode": "webview_resolve_and_open",
+  "matchRegex": ".*t\\.cn/[A-Za-z0-9]{4,}.*",
+  "parameterRegex": "",
+  "triggerRegexes": [
+    ".*t\\.cn/[A-Za-z0-9]{4,}.*"
+  ],
+  "parseAfterRedirect": true,
+  "target": {
+    "type": "url",
+    "template": "${redirectUrl}",
+    "packageName": "com.sina.weibo",
+    "action": "android.intent.action.VIEW"
+  },
+  "createdAt": 1796728273444
+}

@@ -1,0 +1,21 @@
+{
+  "id": "b_3",
+  "name": "B站动态",
+  "category": "link",
+  "actionMode": "parse_and_open",
+  "matchRegex": ".*[tm]\\.bilibili\\.com/(?:opus/|dynamic/)?\\d+.*",
+  "parameterRegex": "[tm]\\.bilibili\\.com/(?:opus/|dynamic/)?(\\d+)",
+  "triggerRegexes": [
+    ".*[tm]\\.bilibili\\.com/(?:opus/|dynamic/)?\\d+.*"
+  ],
+  "extractionRegexes": [
+    "[tm]\\.bilibili\\.com/(?:opus/|dynamic/)?(\\d+)"
+  ],
+  "target": {
+    "type": "url",
+    "template": "bilibili://following/detail/${r1}",
+    "packageName": "com.example.piliplus",
+    "action": "android.intent.action.VIEW"
+  },
+  "createdAt": 1796487077213
+}

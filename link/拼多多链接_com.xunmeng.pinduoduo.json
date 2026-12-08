@@ -2,15 +2,12 @@
   "id": "pinduoduo_goods_parse_open",
   "name": "拼多多链接",
   "category": "link",
-  "enabled": true,
   "actionMode": "direct_open",
-  "matchRegex": ".*yangkeduo\\.com.*",
+  "matchRegex": ".*(?:yangkeduo|pinduoduo)\\.com.*",
   "parameterRegex": "",
   "triggerRegexes": [
-    ".*yangkeduo\\.com.*"
+    ".*(?:yangkeduo|pinduoduo)\\.com.*"
   ],
-  "extractionRegexes": [],
-  "parseAfterRedirect": false,
   "target": {
     "type": "url",
     "template": "${url:input}",

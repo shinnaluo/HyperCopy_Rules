@@ -1,11 +1,18 @@
 {
+  "id": "jd",
   "name": "京东链接",
   "category": "link",
   "actionMode": "direct_open",
-  "matchRegex": ".*[/.]3\\.cn.*|.*[/.]jd\\.com.*",
+  "matchRegex": ".*(?:[/.]3\\.cn|[/.]jd\\.com|jd\\.com)/?.*",
+  "parameterRegex": "",
+  "triggerRegexes": [
+    ".*(?:[/.]3\\.cn|[/.]jd\\.com|jd\\.com)/?.*"
+  ],
   "target": {
     "type": "url",
     "template": "openapp.jdmobile://virtual?params={'category':'jump','des':'m','url':'${url:input}'}",
-    "packageName": "com.jingdong.app.mall"
-  }
+    "packageName": "com.jingdong.app.mall",
+    "action": "android.intent.action.VIEW"
+  },
+  "createdAt": 1787746757691
 }

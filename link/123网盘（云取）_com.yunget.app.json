@@ -1,0 +1,20 @@
+{
+  "id": "123_2",
+  "name": "123网盘（云取）",
+  "category": "link",
+  "actionMode": "direct_open",
+  "matchRegex": ".*123pan\\.com.*",
+  "parameterRegex": "",
+  "triggerRegexes": [
+    ".*123pan\\.com.*",
+    ".*123pan\\.cn.*",
+    ".*123\\d{3}\\.com.*"
+  ],
+  "target": {
+    "type": "url",
+    "template": "${url:input}",
+    "packageName": "com.yunget.app",
+    "action": "android.intent.action.VIEW"
+  },
+  "createdAt": 1796724126457
+}

@@ -1,0 +1,18 @@
+{
+  "id": "b_4",
+  "name": "B站",
+  "category": "link",
+  "actionMode": "direct_open",
+  "matchRegex": ".*(?:bilibili\\.com|bilibili\\.tv|bilibili\\.cn|b23\\.tv).*",
+  "parameterRegex": "",
+  "triggerRegexes": [
+    ".*(?:bilibili\\.com|bilibili\\.tv|bilibili\\.cn|b23\\.tv).*"
+  ],
+  "target": {
+    "type": "url",
+    "template": "${url:input}",
+    "packageName": "com.example.piliplus",
+    "action": "android.intent.action.VIEW"
+  },
+  "createdAt": 1796724126457
+}

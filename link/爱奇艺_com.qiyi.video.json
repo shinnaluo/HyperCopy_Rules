@@ -1,0 +1,18 @@
+{
+  "id": "iqiyi_video",
+  "name": "爱奇艺",
+  "category": "link",
+  "actionMode": "direct_open",
+  "matchRegex": ".*iqiyi\\.com/.*",
+  "parameterRegex": "",
+  "triggerRegexes": [
+    ".*iqiyi\\.com/.*"
+  ],
+  "target": {
+    "type": "url",
+    "template": "${url:input}",
+    "packageName": "com.qiyi.video",
+    "action": "android.intent.action.VIEW"
+  },
+  "createdAt": 1796728273444
+}

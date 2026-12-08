@@ -1,18 +1,13 @@
 {
+  "id": "meituan",
   "name": "美团",
   "category": "link",
-  "enabled": true,
   "actionMode": "direct_open",
   "matchRegex": ".*dpurl\\.cn.*",
-  "parameterRegex": ".*(.+).*",
+  "parameterRegex": "",
   "triggerRegexes": [
     ".*dpurl\\.cn.*"
   ],
-  "extractionRegexes": [
-    ".*(.+).*"
-  ],
-  "parseAfterRedirect": false,
-  "clearClipboardAfterJump": true,
   "target": {
     "type": "url",
     "template": "imeituan://www.meituan.com/web?notitlebar=1&url=${url:input}",

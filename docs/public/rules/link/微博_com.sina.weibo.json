@@ -1,0 +1,21 @@
+{
+  "id": "weibo",
+  "name": "微博",
+  "category": "link",
+  "actionMode": "parse_and_open",
+  "matchRegex": ".*weibo\\.(?:com|cn)/\\d+/[A-Za-z0-9]+.*",
+  "parameterRegex": "weibo\\.(?:com|cn)/\\d+/([A-Za-z0-9]+)",
+  "triggerRegexes": [
+    ".*weibo\\.(?:com|cn)/\\d+/[A-Za-z0-9]+.*"
+  ],
+  "extractionRegexes": [
+    "weibo\\.(?:com|cn)/\\d+/([A-Za-z0-9]+)"
+  ],
+  "target": {
+    "type": "url",
+    "template": "sinaweibo://detail?mblogid=${r1}",
+    "packageName": "com.sina.weibo",
+    "action": "android.intent.action.VIEW"
+  },
+  "createdAt": 1796724126457
+}

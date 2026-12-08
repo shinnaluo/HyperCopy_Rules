@@ -1,0 +1,18 @@
+{
+  "id": "115_5",
+  "name": "115分享链接（云取）",
+  "category": "link",
+  "actionMode": "direct_open",
+  "matchRegex": ".*115(?:cdn)?\\.com/s/[A-Za-z0-9]+.*",
+  "parameterRegex": "",
+  "triggerRegexes": [
+    ".*115(?:cdn)?\\.com/s/[A-Za-z0-9]+.*"
+  ],
+  "target": {
+    "type": "url",
+    "template": "${url:input}",
+    "packageName": "com.yunget.app",
+    "action": "android.intent.action.VIEW"
+  },
+  "createdAt": 1796724126457
+}

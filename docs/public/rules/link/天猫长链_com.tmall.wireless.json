@@ -1,0 +1,18 @@
+{
+  "id": "tmall_long_item",
+  "name": "天猫长链",
+  "category": "link",
+  "actionMode": "direct_open",
+  "matchRegex": ".*(?:detail|item)\\.tmall\\.com/.*",
+  "parameterRegex": "",
+  "triggerRegexes": [
+    ".*(?:detail|item)\\.tmall\\.com/.*"
+  ],
+  "target": {
+    "type": "url",
+    "template": "${url:input}",
+    "packageName": "com.tmall.wireless",
+    "action": "android.intent.action.VIEW"
+  },
+  "createdAt": 1796728273444
+}

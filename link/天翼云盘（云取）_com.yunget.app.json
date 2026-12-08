@@ -1,0 +1,18 @@
+{
+  "id": "tianyi_cloud_yunget",
+  "name": "天翼云盘（云取）",
+  "category": "link",
+  "actionMode": "direct_open",
+  "matchRegex": ".*cloud\\.189\\.cn/.*",
+  "parameterRegex": "",
+  "triggerRegexes": [
+    ".*cloud\\.189\\.cn/.*"
+  ],
+  "target": {
+    "type": "url",
+    "template": "${url:input}",
+    "packageName": "com.yunget.app",
+    "action": "android.intent.action.VIEW"
+  },
+  "createdAt": 1796728273444
+}

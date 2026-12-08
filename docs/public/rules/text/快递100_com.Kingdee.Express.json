@@ -1,0 +1,20 @@
+{
+  "id": "cloud_text_快递100_com.Kingdee.Express",
+  "name": "快递100-首页",
+  "category": "express",
+  "actionMode": "direct_open",
+  "matchRegex": "\\b(?:SF|YT|YTO|ZTO|STO|YD|EMS|JD|JDB|JDC|JDD|JDG|JT|DPK|DPL|HTKY)\\d{9,20}\\b",
+  "parameterRegex": "",
+  "triggerRegexes": [
+    "\\b(?:SF|YT|YTO|ZTO|STO|YD|EMS|JD|JDB|JDC|JDD|JDG|JT|DPK|DPL|HTKY)\\d{9,20}\\b",
+    "\\b[A-Z]{2}\\d{9}[A-Z]{2}\\b",
+    "\\b(?:50\\d{11}|7\\d{12,13}|43\\d{13}|46\\d{13}|79\\d{13}|777\\d{12})\\b"
+  ],
+  "target": {
+    "type": "url",
+    "template": "",
+    "packageName": "com.Kingdee.Express",
+    "action": "android.intent.action.VIEW"
+  },
+  "createdAt": 1796724126457
+}

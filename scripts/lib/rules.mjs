@@ -96,7 +96,84 @@ export function loadRules(root, dirs = SRC_DIRS) {
       result.push(item)
     }
   }
-  return result
+  return result.sort(compareByOrder)
+}
+
+/**
+ * App 端 findRule 取第一条命中的规则，所以「谁先谁后」直接决定结果：
+ * 具体规则必须排在通用规则前面，兜底的浏览器永远最后。
+ * 这里的顺序同时作用于 bundle-from-repo 打包和 build-index 生成的 index.json，
+ * 保证 App 从云端下载下来的顺序与导入包一致。
+ */
+export const RULE_ORDER = [
+  'B站视频',
+  'B站直播',
+  'B站动态',
+  'B站',
+  // 网盘：云取 → 对应网盘 → 浏览器（最后），靠 App 的「目标包没装就跳过」逐级退让
+  '115分享链接（云取）',
+  '115分享链接',
+  '115分享链接（无访问码）',
+  '115磁力链接',
+  '115电驴链接',
+  '123网盘（云取）',
+  '123网盘',
+  '百度网盘（云取）',
+  '百度网盘',
+  '夸克网盘（云取）',
+  '夸克网盘',
+  '迅雷云盘（云取）',
+  '迅雷云盘',
+  '阿里云盘（云取）',
+  '阿里云盘',
+  '中国移动云盘（云取）',
+  '中国移动云盘',
+  '天翼云盘（云取）',
+  '天翼云盘',
+  '淘宝短链',
+  '淘宝长链',
+  '天猫长链',
+  '淘口令',
+  '闲鱼',
+  '拼多多链接',
+  '京东',
+  '小红书',
+  '抖音长链',
+  '抖音',
+  '快手',
+  '微博',
+  '微博短链',
+  '微博移动版',
+  '知乎',
+  '网易云音乐短链',
+  '网易云音乐',
+  'X',
+  'Telegram',
+  '小米社区',
+  '腾讯视频',
+  '爱奇艺',
+  '优酷',
+  '芒果TV',
+  '美团',
+  '美团长链',
+  '大众点评',
+  '酷安',
+  '高德地址跳转',
+  '快递100',
+]
+
+const CATCH_ALL = ['浏览器', 'Chrome']
+
+function orderWeight(displayName) {
+  if (CATCH_ALL.includes(displayName)) return 900
+  const index = RULE_ORDER.indexOf(displayName)
+  return index === -1 ? 500 : index
+}
+
+function compareByOrder(a, b) {
+  const diff = orderWeight(a.displayName) - orderWeight(b.displayName)
+  if (diff !== 0) return diff
+  return a.fileName < b.fileName ? -1 : a.fileName > b.fileName ? 1 : 0
 }
 
 const URL_PLACEHOLDER = /\$\{url:([^}]+)\}/g

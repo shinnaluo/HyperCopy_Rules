@@ -1,0 +1,18 @@
+{
+  "id": "mcloud_17",
+  "name": "中国移动云盘",
+  "category": "link",
+  "actionMode": "direct_open",
+  "matchRegex": ".*yun\\.139\\.com.*",
+  "parameterRegex": "",
+  "triggerRegexes": [
+    ".*yun\\.139\\.com.*"
+  ],
+  "target": {
+    "type": "url",
+    "template": "${url:input}",
+    "packageName": "com.chinamobile.mcloud",
+    "action": "android.intent.action.VIEW"
+  },
+  "createdAt": 1796487042620
+}

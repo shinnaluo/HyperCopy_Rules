@@ -1,0 +1,18 @@
+{
+  "id": "weibo_mobile",
+  "name": "微博移动版",
+  "category": "link",
+  "actionMode": "direct_open",
+  "matchRegex": ".*m\\.weibo\\.cn/.*",
+  "parameterRegex": "",
+  "triggerRegexes": [
+    ".*m\\.weibo\\.cn/.*"
+  ],
+  "target": {
+    "type": "url",
+    "template": "${url:input}",
+    "packageName": "com.sina.weibo",
+    "action": "android.intent.action.VIEW"
+  },
+  "createdAt": 1796728273444
+}

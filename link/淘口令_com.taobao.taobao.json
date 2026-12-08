@@ -1,17 +1,16 @@
 {
+  "id": "taokouling",
   "name": "淘口令",
   "category": "link",
-  "enabled": true,
   "actionMode": "direct_open",
-  "matchRegex": "[_\\$￥₳€£][a-zA-Z0-9]{6,20}[_\\$￥₳€£]",
-  "parameterRegex": "[_\\$￥₳€£][a-zA-Z0-9]{6,20}[_\\$￥₳€£]",
+  "matchRegex": "[_$￥₳€£][a-zA-Z0-9]{6,20}[_$￥₳€£]",
+  "parameterRegex": "([_$￥₳€£][a-zA-Z0-9]{6,20}[_$￥₳€£])",
   "triggerRegexes": [
-    "[_\\$￥₳€£][a-zA-Z0-9]{6,20}[_\\$￥₳€£]"
+    "[_$￥₳€£][a-zA-Z0-9]{6,20}[_$￥₳€£]"
   ],
   "extractionRegexes": [
-    "([_\\$￥₳€£][a-zA-Z0-9]{6,20}[_\\$￥₳€£])"
+    "([_$￥₳€£][a-zA-Z0-9]{6,20}[_$￥₳€£])"
   ],
-  "parseAfterRedirect": false,
   "target": {
     "type": "url",
     "template": "",

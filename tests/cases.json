@@ -1,26 +1,45 @@
 [
   {
-    "file": "link/B站视频_tv.danmaku.bili.json",
+    "file": "link/B站视频_com.example.piliplus.json",
     "input": "https://www.bilibili.com/video/BV1xx411c7mD?share_source=copy_web",
     "expect": {
       "matched": true,
       "template": "bilibili://video/BV1xx411c7mD",
-      "packageName": "tv.danmaku.bili"
+      "packageName": "com.example.piliplus"
     }
   },
   {
-    "file": "link/B站视频_tv.danmaku.bili.json",
+    "file": "link/B站视频_com.example.piliplus.json",
     "input": "https://example.com/article/123",
     "expect": {
       "matched": false
     }
   },
   {
-    "file": "link/B站短链接_tv.danmaku.bili.json",
-    "input": "https://www.bilibili.com/video/BV1xx411c7mD",
+    "file": "link/B站_com.example.piliplus.json",
+    "input": "https://b23.tv/AbCdEfG",
     "expect": {
       "matched": true,
-      "template": "bilibili://video/BV1xx411c7mD"
+      "template": "https://b23.tv/AbCdEfG",
+      "packageName": "com.example.piliplus"
+    }
+  },
+  {
+    "file": "link/B站直播_com.example.piliplus.json",
+    "input": "https://live.bilibili.com/12345?broadcast_type=0",
+    "expect": {
+      "matched": true,
+      "template": "bilibili://live/12345",
+      "packageName": "com.example.piliplus"
+    }
+  },
+  {
+    "file": "link/B站动态_com.example.piliplus.json",
+    "input": "https://t.bilibili.com/987654321?share_source=copy",
+    "expect": {
+      "matched": true,
+      "template": "bilibili://following/detail/987654321",
+      "packageName": "com.example.piliplus"
     }
   },
   {
@@ -72,18 +91,241 @@
     }
   },
   {
-    "file": "link/淘宝_com.taobao.taobao.json",
+    "file": "link/淘宝短链_com.taobao.taobao.json",
     "input": "https://e.tb.cn/h.abcdefg",
     "expect": {
       "matched": true,
-      "template": "https://e.tb.cn/h.abcdefg"
+      "template": "https://e.tb.cn/h.abcdefg",
+      "packageName": "com.taobao.taobao"
     }
   },
   {
-    "file": "link/淘宝_com.taobao.taobao.json",
+    "file": "link/淘宝短链_com.taobao.taobao.json",
     "input": "https://example.com/atb.cn",
     "expect": {
       "matched": false
+    }
+  },
+  {
+    "file": "link/115分享链接_com.ylmf.androidclient.json",
+    "input": "https://115cdn.com/s/abc123?password=x9k2",
+    "expect": {
+      "matched": true,
+      "template": "oof.disk://openurl/https://115cdn.com/s/abc123?password=x9k2",
+      "packageName": "com.ylmf.androidclient"
+    }
+  },
+  {
+    "file": "link/115分享链接（无访问码）_com.ylmf.androidclient.json",
+    "input": "链接: https://115cdn.com/s/abc123 打开115查看",
+    "expect": {
+      "matched": true,
+      "template": "oof.disk://openurl/https://115cdn.com/s/abc123",
+      "packageName": "com.ylmf.androidclient"
+    }
+  },
+  {
+    "file": "text/115磁力链接_com.ylmf.androidclient.json",
+    "input": "magnet:?xt=urn:btih:0123456789abcdef0123456789abcdef01234567",
+    "expect": {
+      "matched": true,
+      "packageName": "com.ylmf.androidclient"
+    }
+  },
+  {
+    "file": "text/115电驴链接_com.ylmf.androidclient.json",
+    "input": "ed2k://|file|movie.1080p.mkv|734003200|0123456789ABCDEF0123456789ABCDEF|/",
+    "expect": {
+      "matched": true,
+      "packageName": "com.ylmf.androidclient"
+    }
+  },
+  {
+    "file": "text/115电驴链接_com.ylmf.androidclient.json",
+    "input": "ed2k 链接看这里：https://example.com/post/1",
+    "expect": {
+      "matched": false
+    }
+  },
+  {
+    "file": "link/抖音长链_com.ss.android.ugc.aweme.json",
+    "input": "https://www.douyin.com/video/7301234567890123456",
+    "expect": {
+      "matched": true,
+      "template": "snssdk1128://aweme/detail/7301234567890123456",
+      "packageName": "com.ss.android.ugc.aweme"
+    }
+  },
+  {
+    "file": "link/抖音长链_com.ss.android.ugc.aweme.json",
+    "input": "https://www.douyin.com/user/MS4wLjABAAAA",
+    "expect": {
+      "matched": false
+    }
+  },
+  {
+    "file": "link/淘宝长链_com.taobao.taobao.json",
+    "input": "https://item.taobao.com/item.htm?id=1234567890",
+    "expect": {
+      "matched": true,
+      "template": "https://item.taobao.com/item.htm?id=1234567890",
+      "packageName": "com.taobao.taobao"
+    }
+  },
+  {
+    "file": "link/淘宝长链_com.taobao.taobao.json",
+    "input": "https://m.tb.cn/h.abcdefg",
+    "expect": {
+      "matched": false
+    }
+  },
+  {
+    "file": "link/天猫长链_com.tmall.wireless.json",
+    "input": "https://detail.tmall.com/item.htm?id=9876543210",
+    "expect": {
+      "matched": true,
+      "template": "https://detail.tmall.com/item.htm?id=9876543210",
+      "packageName": "com.tmall.wireless"
+    }
+  },
+  {
+    "file": "link/美团长链_com.sankuai.meituan.json",
+    "input": "https://i.meituan.com/awp/hfe/block/index.html?url=abc",
+    "expect": {
+      "matched": true,
+      "template": "imeituan://www.meituan.com/web?notitlebar=1&url=https://i.meituan.com/awp/hfe/block/index.html?url=abc",
+      "packageName": "com.sankuai.meituan"
+    }
+  },
+  {
+    "file": "link/美团长链_com.sankuai.meituan.json",
+    "input": "https://dpurl.cn/abcdefg",
+    "expect": {
+      "matched": false
+    }
+  },
+  {
+    "file": "link/大众点评_com.dianping.v1.json",
+    "input": "https://m.dianping.com/shop/123456789",
+    "expect": {
+      "matched": true,
+      "template": "https://m.dianping.com/shop/123456789",
+      "packageName": "com.dianping.v1"
+    }
+  },
+  {
+    "file": "link/微博短链_com.sina.weibo.json",
+    "input": "https://t.cn/A6abcdEF",
+    "redirectUrl": "https://m.weibo.cn/detail/5012345678901234",
+    "expect": {
+      "matched": true,
+      "template": "https://m.weibo.cn/detail/5012345678901234",
+      "packageName": "com.sina.weibo"
+    }
+  },
+  {
+    "file": "link/微博移动版_com.sina.weibo.json",
+    "input": "https://m.weibo.cn/detail/5012345678901234",
+    "expect": {
+      "matched": true,
+      "template": "https://m.weibo.cn/detail/5012345678901234",
+      "packageName": "com.sina.weibo"
+    }
+  },
+  {
+    "file": "link/知乎_com.zhihu.android.json",
+    "input": "https://www.zhihu.com/question/12345678/answer/87654321",
+    "expect": {
+      "matched": true,
+      "template": "https://www.zhihu.com/question/12345678/answer/87654321",
+      "packageName": "com.zhihu.android"
+    }
+  },
+  {
+    "file": "link/知乎_com.zhihu.android.json",
+    "input": "https://example.com/question/1",
+    "expect": {
+      "matched": false
+    }
+  },
+  {
+    "file": "link/网易云音乐_com.netease.cloudmusic.json",
+    "input": "https://music.163.com/song?id=1234567",
+    "expect": {
+      "matched": true,
+      "template": "orpheus://song/1234567",
+      "packageName": "com.netease.cloudmusic"
+    }
+  },
+  {
+    "file": "link/网易云音乐_com.netease.cloudmusic.json",
+    "input": "https://music.163.com/playlist?id=1234567",
+    "expect": {
+      "matched": false
+    }
+  },
+  {
+    "file": "link/网易云音乐短链_com.netease.cloudmusic.json",
+    "input": "https://163cn.tv/abcd1234",
+    "redirectUrl": "https://music.163.com/song?id=7654321",
+    "expect": {
+      "matched": true,
+      "template": "orpheus://song/7654321",
+      "packageName": "com.netease.cloudmusic"
+    }
+  },
+  {
+    "file": "link/天翼云盘（云取）_com.yunget.app.json",
+    "input": "https://cloud.189.cn/t/AbCdEf123",
+    "expect": {
+      "matched": true,
+      "template": "https://cloud.189.cn/t/AbCdEf123",
+      "packageName": "com.yunget.app"
+    }
+  },
+  {
+    "file": "link/天翼云盘_com.cn21.ecloud.json",
+    "input": "https://cloud.189.cn/t/AbCdEf123",
+    "expect": {
+      "matched": true,
+      "template": "https://cloud.189.cn/t/AbCdEf123",
+      "packageName": "com.cn21.ecloud"
+    }
+  },
+  {
+    "file": "link/腾讯视频_com.tencent.qqlive.json",
+    "input": "https://v.qq.com/x/cover/mzc00200abcdefg.html",
+    "expect": {
+      "matched": true,
+      "template": "https://v.qq.com/x/cover/mzc00200abcdefg.html",
+      "packageName": "com.tencent.qqlive"
+    }
+  },
+  {
+    "file": "link/爱奇艺_com.qiyi.video.json",
+    "input": "https://www.iqiyi.com/v_19rr7abcdef.html",
+    "expect": {
+      "matched": true,
+      "template": "https://www.iqiyi.com/v_19rr7abcdef.html",
+      "packageName": "com.qiyi.video"
+    }
+  },
+  {
+    "file": "link/优酷_com.youku.phone.json",
+    "input": "https://v.youku.com/v_show/id_XNTk1MjM0NTY3OA==.html",
+    "expect": {
+      "matched": true,
+      "template": "https://v.youku.com/v_show/id_XNTk1MjM0NTY3OA==.html",
+      "packageName": "com.youku.phone"
+    }
+  },
+  {
+    "file": "link/芒果TV_com.hunantv.imgo.activity.json",
+    "input": "https://www.mgtv.com/b/123456/7891011.html",
+    "expect": {
+      "matched": true,
+      "template": "https://www.mgtv.com/b/123456/7891011.html",
+      "packageName": "com.hunantv.imgo.activity"
     }
   }
 ]

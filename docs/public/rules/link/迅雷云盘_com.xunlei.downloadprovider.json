@@ -1,0 +1,18 @@
+{
+  "id": "downloadprovider_13",
+  "name": "迅雷云盘",
+  "category": "link",
+  "actionMode": "direct_open",
+  "matchRegex": ".*pan\\.xunlei\\.com.*",
+  "parameterRegex": "",
+  "triggerRegexes": [
+    ".*pan\\.xunlei\\.com.*"
+  ],
+  "target": {
+    "type": "url",
+    "template": "${url:input}",
+    "packageName": "com.xunlei.downloadprovider",
+    "action": "android.intent.action.VIEW"
+  },
+  "createdAt": 1796487053969
+}

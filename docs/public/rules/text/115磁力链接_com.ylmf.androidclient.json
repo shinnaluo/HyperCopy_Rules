@@ -1,0 +1,21 @@
+{
+  "id": "115_3",
+  "name": "115磁力链接",
+  "category": "text",
+  "actionMode": "direct_open",
+  "matchRegex": "magnet:\\?xt=urn:btih:[A-Za-z0-9]{32,40}",
+  "parameterRegex": "(magnet:\\?xt=urn:btih:[^\\s]+)",
+  "triggerRegexes": [
+    "magnet:\\?xt=urn:btih:[A-Za-z0-9]{32,40}"
+  ],
+  "extractionRegexes": [
+    "(magnet:\\?xt=urn:btih:[^\\s]+)"
+  ],
+  "target": {
+    "type": "url",
+    "template": "",
+    "packageName": "com.ylmf.androidclient",
+    "action": "android.intent.action.VIEW"
+  },
+  "createdAt": 1796724126457
+}

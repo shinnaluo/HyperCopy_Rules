@@ -2,22 +2,17 @@
   "id": "cloud_link_夸克网盘_com.quark.clouddrive",
   "name": "夸克网盘",
   "category": "link",
-  "enabled": true,
   "actionMode": "direct_open",
-  "matchRegex": "pan\\.quark\\.cn",
-  "parameterRegex": ".*(.+).*",
+  "matchRegex": ".*pan\\.quark\\.cn.*",
+  "parameterRegex": "",
   "triggerRegexes": [
-    "pan\\.quark\\.cn"
+    ".*pan\\.quark\\.cn.*"
   ],
-  "extractionRegexes": [
-    ".*(.+).*"
-  ],
-  "parseAfterRedirect": false,
   "target": {
     "type": "url",
-    "template": "",
+    "template": "qklink://www.uc.cn/b20b84fd735a8dd3f7541129bacc4e9a?action=open_url&url=${url:input}",
     "packageName": "com.quark.clouddrive",
-    "action": "android.intent.action.MAIN"
+    "action": "android.intent.action.VIEW"
   },
-  "createdAt": 1782893786187
+  "createdAt": 1787748832718
 }

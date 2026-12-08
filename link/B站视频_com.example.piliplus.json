@@ -1,0 +1,21 @@
+{
+  "id": "b",
+  "name": "B站视频",
+  "category": "link",
+  "actionMode": "parse_and_open",
+  "matchRegex": ".*bilibili\\.com/video/(?:BV[0-9A-Za-z]+|av\\d+).*",
+  "parameterRegex": "(BV[0-9A-Za-z]+|av\\d+)",
+  "triggerRegexes": [
+    ".*bilibili\\.com/video/(?:BV[0-9A-Za-z]+|av\\d+).*"
+  ],
+  "extractionRegexes": [
+    "(BV[0-9A-Za-z]+|av\\d+)"
+  ],
+  "target": {
+    "type": "url",
+    "template": "bilibili://video/${r1}",
+    "packageName": "com.example.piliplus",
+    "action": "android.intent.action.VIEW"
+  },
+  "createdAt": 1787746813151
+}

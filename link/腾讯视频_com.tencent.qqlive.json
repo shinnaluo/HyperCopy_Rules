@@ -1,0 +1,18 @@
+{
+  "id": "tencent_video",
+  "name": "腾讯视频",
+  "category": "link",
+  "actionMode": "direct_open",
+  "matchRegex": ".*v\\.qq\\.com/.*",
+  "parameterRegex": "",
+  "triggerRegexes": [
+    ".*v\\.qq\\.com/.*"
+  ],
+  "target": {
+    "type": "url",
+    "template": "${url:input}",
+    "packageName": "com.tencent.qqlive",
+    "action": "android.intent.action.VIEW"
+  },
+  "createdAt": 1796728273444
+}

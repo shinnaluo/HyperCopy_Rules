@@ -1,0 +1,18 @@
+{
+  "id": "app_12",
+  "name": "迅雷云盘（云取）",
+  "category": "link",
+  "actionMode": "direct_open",
+  "matchRegex": ".*pan\\.xunlei\\.com.*",
+  "parameterRegex": "",
+  "triggerRegexes": [
+    ".*pan\\.xunlei\\.com.*"
+  ],
+  "target": {
+    "type": "url",
+    "template": "${url:input}",
+    "packageName": "com.yunget.app",
+    "action": "android.intent.action.VIEW"
+  },
+  "createdAt": 1796724126457
+}

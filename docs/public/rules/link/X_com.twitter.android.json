@@ -1,0 +1,18 @@
+{
+  "id": "x_twitter",
+  "name": "X",
+  "category": "link",
+  "actionMode": "direct_open",
+  "matchRegex": ".*(?:x|twitter)\\.com/.*",
+  "parameterRegex": "",
+  "triggerRegexes": [
+    ".*(?:x|twitter)\\.com/.*"
+  ],
+  "target": {
+    "type": "url",
+    "template": "${url:input}",
+    "packageName": "com.twitter.android",
+    "action": "android.intent.action.VIEW"
+  },
+  "createdAt": 1796724126457
+}

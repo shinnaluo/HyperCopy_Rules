@@ -1,0 +1,21 @@
+{
+  "id": "douyin_long_video",
+  "name": "抖音长链",
+  "category": "link",
+  "actionMode": "parse_and_open",
+  "matchRegex": ".*douyin\\.com/(?:share/)?(?:video|note)/\\d+.*",
+  "parameterRegex": "douyin\\.com/(?:share/)?(?:video|note)/(\\d+)",
+  "triggerRegexes": [
+    ".*douyin\\.com/(?:share/)?(?:video|note)/\\d+.*"
+  ],
+  "extractionRegexes": [
+    "douyin\\.com/(?:share/)?(?:video|note)/(\\d+)"
+  ],
+  "target": {
+    "type": "url",
+    "template": "snssdk1128://aweme/detail/${r1}",
+    "packageName": "com.ss.android.ugc.aweme",
+    "action": "android.intent.action.VIEW"
+  },
+  "createdAt": 1796728273444
+}

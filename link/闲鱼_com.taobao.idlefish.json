@@ -1,21 +1,16 @@
 {
+  "id": "xianyu",
   "name": "闲鱼",
   "category": "link",
-  "enabled": true,
-  "actionMode": "parse_and_open",
-  "matchRegex": ".*m\\.tb\\.cn.*",
-  "parameterRegex": ".*(https:.*) .*",
+  "actionMode": "direct_open",
+  "matchRegex": ".*(?:goofish\\.com|2\\.taobao\\.com).*",
+  "parameterRegex": "",
   "triggerRegexes": [
-    ".*m\\.tb\\.cn.*"
+    ".*(?:goofish\\.com|2\\.taobao\\.com).*"
   ],
-  "extractionRegexes": [
-    ".*(https:.*) .*"
-  ],
-  "parseAfterRedirect": false,
-  "clearClipboardAfterJump": true,
   "target": {
     "type": "url",
-    "template": "fleamarket:\/\/2.taobao.com\/onepiece?h5Url=${url:input}",
+    "template": "fleamarket://2.taobao.com/onepiece?h5Url=${url:input}",
     "packageName": "com.taobao.idlefish",
     "action": "android.intent.action.VIEW"
   },

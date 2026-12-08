@@ -1,0 +1,22 @@
+{
+  "id": "netease_music_short",
+  "name": "网易云音乐短链",
+  "category": "link",
+  "actionMode": "webview_resolve_and_open",
+  "matchRegex": ".*163cn\\.tv/[A-Za-z0-9]+.*",
+  "parameterRegex": "song(?:\\?id=|/)(\\d+)",
+  "triggerRegexes": [
+    ".*163cn\\.tv/[A-Za-z0-9]+.*"
+  ],
+  "extractionRegexes": [
+    "song(?:\\?id=|/)(\\d+)"
+  ],
+  "parseAfterRedirect": true,
+  "target": {
+    "type": "url",
+    "template": "orpheus://song/${r1}",
+    "packageName": "com.netease.cloudmusic",
+    "action": "android.intent.action.VIEW"
+  },
+  "createdAt": 1796728273444
+}

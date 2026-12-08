@@ -1,0 +1,21 @@
+{
+  "id": "115_4",
+  "name": "115电驴链接",
+  "category": "text",
+  "actionMode": "direct_open",
+  "matchRegex": "ed2k://\\|file\\|[^|\\r\\n]{1,255}\\|\\d+\\|[0-9A-Fa-f]{32}\\|/",
+  "parameterRegex": "(ed2k://\\|file\\|[^|\\r\\n]{1,255}\\|\\d+\\|[0-9A-Fa-f]{32}\\|/)",
+  "triggerRegexes": [
+    "ed2k://\\|file\\|[^|\\r\\n]{1,255}\\|\\d+\\|[0-9A-Fa-f]{32}\\|/"
+  ],
+  "extractionRegexes": [
+    "(ed2k://\\|file\\|[^|\\r\\n]{1,255}\\|\\d+\\|[0-9A-Fa-f]{32}\\|/)"
+  ],
+  "target": {
+    "type": "url",
+    "template": "",
+    "packageName": "com.ylmf.androidclient",
+    "action": "android.intent.action.VIEW"
+  },
+  "createdAt": 1796724126457
+}

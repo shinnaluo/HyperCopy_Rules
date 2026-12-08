@@ -1,0 +1,18 @@
+{
+  "id": "youku_video",
+  "name": "优酷",
+  "category": "link",
+  "actionMode": "direct_open",
+  "matchRegex": ".*youku\\.com/.*",
+  "parameterRegex": "",
+  "triggerRegexes": [
+    ".*youku\\.com/.*"
+  ],
+  "target": {
+    "type": "url",
+    "template": "${url:input}",
+    "packageName": "com.youku.phone",
+    "action": "android.intent.action.VIEW"
+  },
+  "createdAt": 1796728273444
+}
