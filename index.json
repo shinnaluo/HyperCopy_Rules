@@ -426,7 +426,8 @@
     "packageName": "com.xingin.xhs",
     "actionMode": "webview_resolve_and_open",
     "createdAt": 1785676288469,
-    "file": "rules/link/小红书_com.xingin.xhs.json"
+    "file": "rules/link/小红书_com.xingin.xhs.json",
+    "hash": "94c389d70ad471d4"
   },
   {
     "id": "douyin_long_video",
@@ -435,7 +436,8 @@
     "packageName": "com.ss.android.ugc.aweme",
     "actionMode": "parse_and_open",
     "createdAt": 1796728273444,
-    "file": "rules/link/抖音长链_com.ss.android.ugc.aweme.json"
+    "file": "rules/link/抖音长链_com.ss.android.ugc.aweme.json",
+    "hash": "4c506ecfe10d589b"
   },
   {
     "id": "douyin_short_webview_resolve",
