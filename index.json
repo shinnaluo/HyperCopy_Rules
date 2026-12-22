@@ -427,7 +427,7 @@
     "actionMode": "webview_resolve_and_open",
     "createdAt": 1785676288469,
     "file": "rules/link/小红书_com.xingin.xhs.json",
-    "hash": "94c389d70ad471d4"
+    "hash": "a25d534167bd5823"
   },
   {
     "id": "douyin_long_video",
@@ -477,7 +477,7 @@
     "actionMode": "webview_resolve_and_open",
     "createdAt": 1796724126457,
     "file": "rules/link/快手_com.smile.gifmaker.json",
-    "hash": "e4e60b8a65430534"
+    "hash": "423d0ac2c0e4cccb"
   },
   {
     "id": "weibo",
@@ -720,6 +720,26 @@
     "hash": "97d505f35eb8f865"
   },
   {
+    "id": "github",
+    "name": "GitHub",
+    "category": "link",
+    "packageName": "com.github.android",
+    "actionMode": "direct_open",
+    "createdAt": 1797936000000,
+    "file": "rules/link/GitHub_com.github.android.json",
+    "hash": "5bc12a0ec7a11de5"
+  },
+  {
+    "id": "douban",
+    "name": "豆瓣",
+    "category": "link",
+    "packageName": "com.douban.frodo",
+    "actionMode": "direct_open",
+    "createdAt": 1797936000000,
+    "file": "rules/link/豆瓣_com.douban.frodo.json",
+    "hash": "fa875d3ffad72e3e"
+  },
+  {
     "id": "emmx_31",
     "name": "浏览器",
     "category": "link",
@@ -740,16 +760,6 @@
     "hash": "a638a07e92b55fc1"
   },
   {
-    "id": "sms_1",
-    "name": "验证码通用",
-    "category": "sms",
-    "packageName": "",
-    "actionMode": "direct_open",
-    "createdAt": 1796980188218,
-    "file": "rules/sms/验证码通用.json",
-    "hash": "a3615c5167f529a7"
-  },
-  {
     "id": "sms_2",
     "name": "取件码",
     "category": "sms",
@@ -757,7 +767,7 @@
     "actionMode": "direct_open",
     "createdAt": 1796980188218,
     "file": "rules/sms/取件码.json",
-    "hash": "d03b4a27ec3438b0"
+    "hash": "866fd9f619e3167b"
   },
   {
     "id": "sms_3",
@@ -767,6 +777,16 @@
     "actionMode": "direct_open",
     "createdAt": 1796980188218,
     "file": "rules/sms/账号安全.json",
-    "hash": "54b9248764a08d06"
+    "hash": "7239f2999a3d3a9c"
+  },
+  {
+    "id": "sms_1",
+    "name": "验证码通用",
+    "category": "sms",
+    "packageName": "",
+    "actionMode": "direct_open",
+    "createdAt": 1796980188218,
+    "file": "rules/sms/验证码通用.json",
+    "hash": "b0167c659054f6b2"
   }
 ]
