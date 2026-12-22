@@ -106,6 +106,35 @@ App 端从文件名里拆出显示名和包名，云端列表和下载后的规�
 }
 ```
 
+## 规则包（App 导出的整包）
+
+App 的「导出中心 → 只导规则包」和规则页「分享」产出的是同一个格式：应用私有 `rules.json`
+再加两个说明字段。可以直接改，也可以原样导回。
+
+```json
+{
+  "schemaVersion": 2,
+  "version": 2,
+  "exportedAt": 1766361600000,
+  "exportedBy": "HyperCopy",
+  "rules": [ { "id": "...", "name": "...", "target": { ... } } ],
+  "groups": [
+    { "id": "netdisk", "name": "百度网盘", "categoryId": "netdisk", "sort": 10 }
+  ]
+}
+```
+
+`groups` 是 1.378 起才有的段：规则体里只有 `groupKey` 这个 id，组名、大类、组间顺序
+原本只存在设备的 `rule_groups.json` 里，不带过去对方那边就全是「未分组」。
+几条约定：
+
+- 只带这些规则实际挂着的组，不是整张分组表；没有 `groupKey` 的规则不会带出任何组；
+- 导入时先补分组再合并规则，只建本地没有的（同 id 或同名都算已有），不改对方改过的组名；
+- 老版本导出的包没有这一段，导入照旧，规则按名称/包名自动归组。
+
+本仓库的 `scripts/rules-from-bundle.mjs` 只读 `rules`，`groups`、`groupKey`、`priority`
+这类只在单机上有意义的字段都会被忽略，不会写进 `link/` `text/` 里的规则文件。
+
 ## 本地校验与测试
 
 ```bash
