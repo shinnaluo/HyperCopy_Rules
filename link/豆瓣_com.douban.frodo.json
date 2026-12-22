@@ -1,0 +1,19 @@
+{
+  "id": "douban",
+  "name": "豆瓣",
+  "category": "link",
+  "actionMode": "direct_open",
+  "matchRegex": ".*(?:\\/\\/|\\.)douban\\.com\\/.*",
+  "parameterRegex": "",
+  "triggerRegexes": [
+    ".*(?:\\/\\/|\\.)douban\\.com\\/.*"
+  ],
+  "target": {
+    "type": "url",
+    "template": "${url:input}",
+    "packageName": "com.douban.frodo",
+    "action": "android.intent.action.VIEW"
+  },
+  "createdAt": 1797936000000,
+  "extractionRegexes": []
+}

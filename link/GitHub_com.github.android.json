@@ -1,0 +1,19 @@
+{
+  "id": "github",
+  "name": "GitHub",
+  "category": "link",
+  "actionMode": "direct_open",
+  "matchRegex": ".*(?:\\/\\/|\\.)github\\.com\\/.*",
+  "parameterRegex": "",
+  "triggerRegexes": [
+    ".*(?:\\/\\/|\\.)github\\.com\\/.*"
+  ],
+  "target": {
+    "type": "url",
+    "template": "${url:input}",
+    "packageName": "com.github.android",
+    "action": "android.intent.action.VIEW"
+  },
+  "createdAt": 1797936000000,
+  "extractionRegexes": []
+}

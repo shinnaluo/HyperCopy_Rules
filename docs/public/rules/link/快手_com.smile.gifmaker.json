@@ -3,15 +3,15 @@
   "name": "快手",
   "category": "link",
   "actionMode": "webview_resolve_and_open",
-  "matchRegex": ".*v\\.kuaishou\\.com.*",
-  "parameterRegex": "(?:\\?|&)shareObjectId=([0-9]+)",
+  "matchRegex": ".*(?:kuaishou\\.com|chenzhongtech\\.com).*",
+  "parameterRegex": "(?:shareObjectId=|short-video/|fw/photo/)([A-Za-z0-9]+)",
   "triggerRegexes": [
     ".*v\\.kuaishou\\.com.*",
-    ".*kuaishou\\.com.*",
+    ".*kuaishou\\.com\\/(?:short-video|fw\\/photo)\\/[A-Za-z0-9]+.*",
     ".*chenzhongtech\\.com.*"
   ],
   "extractionRegexes": [
-    "(?:\\?|&)shareObjectId=([0-9]+)"
+    "(?:shareObjectId=|short-video/|fw/photo/)([A-Za-z0-9]+)"
   ],
   "parseAfterRedirect": true,
   "target": {

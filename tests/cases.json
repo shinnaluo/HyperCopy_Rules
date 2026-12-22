@@ -669,5 +669,89 @@
       "template": "https://www.bilibili.com/bangumi/play/ep123456",
       "packageName": "com.example.piliplus"
     }
+  },
+  {
+    "file": "link/小红书_com.xingin.xhs.json",
+    "input": "59 【标题 - 小红书】 😆 http://xhslink.com/a/abc123 复制本条信息",
+    "redirectUrl": "https://www.xiaohongshu.com/discovery/item/65f0abc0000000001203d4e5?source=webshare",
+    "expect": {
+      "matched": true,
+      "template": "xhsdiscover://item/65f0abc0000000001203d4e5",
+      "packageName": "com.xingin.xhs"
+    }
+  },
+  {
+    "file": "link/小红书_com.xingin.xhs.json",
+    "input": "https://www.xiaohongshu.com/explore/65f0abc0000000001203d4e5?xsec_token=AB",
+    "expect": {
+      "matched": true,
+      "template": "xhsdiscover://item/65f0abc0000000001203d4e5",
+      "packageName": "com.xingin.xhs"
+    }
+  },
+  {
+    "file": "link/小红书_com.xingin.xhs.json",
+    "input": "https://www.xiaohongshu.com/user/profile/5f1234567890abcdef123456",
+    "expect": {
+      "matched": false
+    }
+  },
+  {
+    "file": "link/快手_com.smile.gifmaker.json",
+    "input": "https://v.kuaishou.com/abcd 复制此链接，打开快手",
+    "redirectUrl": "https://www.kuaishou.com/short-video/3xabc123456",
+    "expect": {
+      "matched": true,
+      "template": "kwai://work/3xabc123456?enableSlidePlay=true&selectedPhotoId=3xabc123456&path=%2Frest%2Fn%2FopenShare%2Ffeed%2Fview%2Flist",
+      "packageName": "com.smile.gifmaker"
+    }
+  },
+  {
+    "file": "link/快手_com.smile.gifmaker.json",
+    "input": "https://www.kuaishou.com/fw/photo/3xabc123456?shareObjectId=3xabc123456",
+    "expect": {
+      "matched": true,
+      "template": "kwai://work/3xabc123456?enableSlidePlay=true&selectedPhotoId=3xabc123456&path=%2Frest%2Fn%2FopenShare%2Ffeed%2Fview%2Flist",
+      "packageName": "com.smile.gifmaker"
+    }
+  },
+  {
+    "file": "link/快手_com.smile.gifmaker.json",
+    "input": "https://www.kuaishou.com/profile/3xabc123456",
+    "expect": {
+      "matched": false
+    }
+  },
+  {
+    "file": "link/GitHub_com.github.android.json",
+    "input": "https://github.com/shinnaluo/HyperCopy",
+    "expect": {
+      "matched": true,
+      "template": "https://github.com/shinnaluo/HyperCopy",
+      "packageName": "com.github.android"
+    }
+  },
+  {
+    "file": "link/GitHub_com.github.android.json",
+    "input": "https://example.com/github.com/fake",
+    "expect": {
+      "matched": false
+    }
+  },
+  {
+    "file": "link/豆瓣_com.douban.frodo.json",
+    "input": "https://www.douban.com/note/123456789/",
+    "expect": {
+      "matched": true,
+      "template": "https://www.douban.com/note/123456789/",
+      "packageName": "com.douban.frodo"
+    }
+  },
+  {
+    "file": "link/豆瓣_com.douban.frodo.json",
+    "input": "我在豆瓣上看到一篇影评 https://example.com/douban.com/note/1 挺有意思",
+    "expect": {
+      "matched": false
+    }
   }
 ]

@@ -3,14 +3,14 @@
   "name": "小红书",
   "category": "link",
   "actionMode": "webview_resolve_and_open",
-  "matchRegex": ".*xhslink\\.(?:cn|com).*",
-  "parameterRegex": "\\/(?:discovery\\/)?item\\/([a-f0-9]+)",
+  "matchRegex": ".*(?:xhslink\\.(?:cn|com)|xiaohongshu\\.com).*",
+  "parameterRegex": "\\/(?:discovery\\/)?(?:item|explore)\\/([a-f0-9A-F]+)",
   "triggerRegexes": [
     ".*xhslink\\.(?:cn|com).*",
-    ".*xiaohongshu\\.com.*"
+    ".*xiaohongshu\\.com\\/(?:discovery\\/)?(?:item|explore)\\/[a-f0-9A-F]+.*"
   ],
   "extractionRegexes": [
-    "\\/(?:discovery\\/)?item\\/([a-f0-9]+)"
+    "\\/(?:discovery\\/)?(?:item|explore)\\/([a-f0-9A-F]+)"
   ],
   "parseAfterRedirect": true,
   "target": {
