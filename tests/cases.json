@@ -753,5 +753,163 @@
     "expect": {
       "matched": false
     }
+  },
+  {
+    "file": "link/123网盘（云取）_com.yunget.app.json",
+    "input": "https://www.123pan.com/s/abcd-xyz",
+    "expect": {
+      "matched": true,
+      "template": "https://www.123pan.com/s/abcd-xyz",
+      "packageName": "com.yunget.app"
+    }
+  },
+  {
+    "file": "link/123网盘（云取）_com.yunget.app.json",
+    "input": "https://www.123pan.com/s/abcd-xyz?pwd=1a2b",
+    "expect": {
+      "matched": false
+    }
+  },
+  {
+    "file": "link/Telegram_nu.gpu.nagram.json",
+    "input": "https://t.me/durov/123",
+    "expect": {
+      "matched": true,
+      "template": "tg:resolve?domain=durov",
+      "packageName": "nu.gpu.nagram"
+    }
+  },
+  {
+    "file": "link/X_com.twitter.android.json",
+    "input": "https://x.com/elonmusk/status/1234567890",
+    "expect": {
+      "matched": true,
+      "template": "https://x.com/elonmusk/status/1234567890",
+      "packageName": "com.twitter.android"
+    }
+  },
+  {
+    "file": "link/中国移动云盘_com.chinamobile.mcloud.json",
+    "input": "https://yun.139.com/shareweb/#/w/i/abc123",
+    "expect": {
+      "matched": true,
+      "template": "https://yun.139.com/shareweb/#/w/i/abc123",
+      "packageName": "com.chinamobile.mcloud"
+    }
+  },
+  {
+    "file": "link/中国移动云盘（云取）_com.yunget.app.json",
+    "input": "https://yun.139.com/shareweb/#/w/i/abc123",
+    "expect": {
+      "matched": true,
+      "template": "https://yun.139.com/shareweb/#/w/i/abc123",
+      "packageName": "com.yunget.app"
+    }
+  },
+  {
+    "file": "link/夸克网盘_com.quark.clouddrive.json",
+    "input": "https://pan.quark.cn/s/abcdef123456",
+    "expect": {
+      "matched": true,
+      "template": "qklink://www.uc.cn/b20b84fd735a8dd3f7541129bacc4e9a?action=open_url&url=https%3A%2F%2Fpan.quark.cn%2Fs%2Fabcdef123456",
+      "packageName": "com.quark.clouddrive"
+    }
+  },
+  {
+    "file": "link/夸克网盘（云取）_com.yunget.app.json",
+    "input": "https://pan.quark.cn/s/abcdef123456",
+    "expect": {
+      "matched": true,
+      "template": "https://pan.quark.cn/s/abcdef123456",
+      "packageName": "com.yunget.app"
+    }
+  },
+  {
+    "file": "link/小米社区_com.xiaomi.vipaccount.json",
+    "input": "https://s.xiaomi.cn/c/abc?postId=1234567",
+    "expect": {
+      "matched": true,
+      "template": "mio://web.vip.miui.com/page/info/mio/mio/detail?postId=1234567",
+      "packageName": "com.xiaomi.vipaccount"
+    }
+  },
+  {
+    "file": "link/微博_com.sina.weibo.json",
+    "input": "https://weibo.com/1234567890/NabcdEFGh",
+    "expect": {
+      "matched": true,
+      "template": "sinaweibo://detail?mblogid=NabcdEFGh",
+      "packageName": "com.sina.weibo"
+    }
+  },
+  {
+    "file": "link/拼多多链接_com.xunmeng.pinduoduo.json",
+    "input": "https://mobile.yangkeduo.com/goods.html?goods_id=123",
+    "expect": {
+      "matched": true,
+      "template": "https://mobile.yangkeduo.com/goods.html?goods_id=123",
+      "packageName": "com.xunmeng.pinduoduo"
+    }
+  },
+  {
+    "file": "link/浏览器_com.microsoft.emmx.json",
+    "input": "https://example.com/article/1",
+    "expect": {
+      "matched": true,
+      "template": "https://example.com/article/1",
+      "packageName": "com.microsoft.emmx"
+    }
+  },
+  {
+    "file": "link/淘口令_com.taobao.taobao.json",
+    "input": "￥AbCdEf1234￥",
+    "expect": {
+      "matched": true
+    }
+  },
+  {
+    "file": "link/百度网盘_com.baidu.netdisk.json",
+    "input": "https://pan.baidu.com/s/1AbCdEfGhIj",
+    "expect": {
+      "matched": true,
+      "template": "https://pan.baidu.com/s/1AbCdEfGhIj",
+      "packageName": "com.baidu.netdisk"
+    }
+  },
+  {
+    "file": "link/迅雷云盘_com.xunlei.downloadprovider.json",
+    "input": "https://pan.xunlei.com/s/VNabc123",
+    "expect": {
+      "matched": true,
+      "template": "https://pan.xunlei.com/s/VNabc123",
+      "packageName": "com.xunlei.downloadprovider"
+    }
+  },
+  {
+    "file": "link/迅雷云盘（云取）_com.yunget.app.json",
+    "input": "https://pan.xunlei.com/s/VNabc123",
+    "expect": {
+      "matched": true,
+      "template": "https://pan.xunlei.com/s/VNabc123",
+      "packageName": "com.yunget.app"
+    }
+  },
+  {
+    "file": "link/酷安_com.coolapk.market.json",
+    "input": "https://www.coolapk.com/feed/12345678",
+    "expect": {
+      "matched": true,
+      "template": "intent://www.coolapk.com/feed/12345678#Intent;scheme=coolmarket;package=com.coolapk.market;end",
+      "packageName": "com.coolapk.market"
+    }
+  },
+  {
+    "file": "link/阿里云盘分享_com.alicloud.databox.json",
+    "input": "https://www.alipan.com/s/abcdefg123",
+    "expect": {
+      "matched": true,
+      "template": "smartdrive://share/browse?shareId=abcdefg123",
+      "packageName": "com.alicloud.databox"
+    }
   }
 ]
